@@ -7,6 +7,7 @@ from uuid import UUID
 from pydantic import Field, field_validator, model_validator
 
 from app.core.schemas import Dinero, Entrada, Salida, Texto, parcial
+from app.core.fechas import hoy
 
 Codigo = Annotated[str, Field(pattern=r"^[0-9]{3,10}$", description="Solo dígitos, p. ej. 105")]
 NATURALEZA_DE = {"activo": "deudora", "gasto": "deudora", "pasivo": "acreedora", "capital": "acreedora", "ingreso": "acreedora"}
@@ -61,7 +62,7 @@ class AsientoIn(Entrada):
     @field_validator("fecha")
     @classmethod
     def no_futura(cls, v):
-        if v and v > date.today():
+        if v and v > hoy():
             raise ValueError("La fecha del asiento no puede ser futura")
         return v
 

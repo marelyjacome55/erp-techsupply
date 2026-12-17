@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     supabase_secret_key: str = ""
     database_url: str
     cors_origins: str = "http://localhost:5173"
+    timezone: str = "America/Mexico_City"  # zona horaria de la empresa
 
     @property
     def origins(self) -> list[str]:

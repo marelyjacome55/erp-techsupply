@@ -12,6 +12,7 @@ from decimal import Decimal as D
 import pytest
 
 from app.core.db import get_pool
+from app.core.fechas import hoy
 from tests.test_compras_inventario_integration import (
     API, crear, existencia, mover, nuevo_almacen, nuevo_producto, nuevo_proveedor, total,
 )
@@ -62,7 +63,7 @@ def test_flujo_completo_de_venta(client, escenario, usuario_con_rol):
     antes = saldos(client, h)
 
     # cotización → orden: aparta el stock y calcula IVA y comisión
-    vigencia = (date.today() + timedelta(days=7)).isoformat()
+    vigencia = (hoy() + timedelta(days=7)).isoformat()
     r = client.post(f"{API}/ventas/cotizaciones", headers=h_ven, json={**pedido(c, p, 10), "vigencia": vigencia})
     assert r.status_code == 201, r.text
     cot = r.json()
@@ -178,7 +179,7 @@ def test_validaciones_y_permisos_de_ventas(client, escenario, usuario_con_rol):
     assert client.post(f"{API}/ventas/ordenes", headers=h, json=pedido({"id": str(uuid.uuid4())}, p, 1)).status_code == 422
     assert client.post(f"{API}/ventas/ordenes", headers=h, json=pedido(c, {"id": str(uuid.uuid4())}, 1)).status_code == 422
     assert client.post(f"{API}/ventas/ordenes", headers=h, json=pedido(c, p, 0)).status_code == 422
-    ayer = (date.today() - timedelta(days=1)).isoformat()
+    ayer = (hoy() - timedelta(days=1)).isoformat()
     assert client.post(f"{API}/ventas/cotizaciones", headers=h, json={**pedido(c, p, 1), "vigencia": ayer}).status_code == 422
     assert client.post(f"{API}/ventas/ordenes", headers=h_alm, json=pedido(c, p, 1)).status_code == 403
     assert client.post(f"{API}/ventas/ordenes", json=pedido(c, p, 1)).status_code == 401
@@ -190,10 +191,10 @@ def test_validaciones_y_permisos_de_ventas(client, escenario, usuario_con_rol):
 
 def test_cotizacion_vencida_no_se_convierte(client, escenario):
     p, c, h = escenario["p"], escenario["c"], escenario["h"]
-    vigencia = (date.today() + timedelta(days=2)).isoformat()
+    vigencia = (hoy() + timedelta(days=2)).isoformat()
     cot = client.post(f"{API}/ventas/cotizaciones", headers=h, json={**pedido(c, p, 1), "vigencia": vigencia}).json()
     with get_pool().connection() as conn:  # el tiempo pasa: la vigencia queda atrás
-        conn.execute("update cotizacion set vigencia = current_date - 1 where id = %s", [cot["id"]])
+        conn.execute("update cotizacion set vigencia = %s where id = %s", [hoy() - timedelta(days=1), cot["id"]])
     r = client.post(f"{API}/ventas/cotizaciones/{cot['id']}/convertir", headers=h)
     assert r.status_code == 409 and "vencida" in r.json()["detail"]
     assert client.post(f"{API}/ventas/cotizaciones/marcar-vencidas", headers=h).json()["vencidas"] >= 1
@@ -224,7 +225,7 @@ def test_recepcion_genera_cuenta_por_pagar_y_poliza(client, admin, prefijo):
     assert cxp["total"] == 1
     cuenta = cxp["items"][0]  # 95 × 10 = 950 + 152 de IVA
     assert cuenta["monto"] == "1102.00" and cuenta["saldo"] == "1102.00" and cuenta["vencida"] is False
-    assert cuenta["vencimiento"] == (date.today() + timedelta(days=45)).isoformat()
+    assert cuenta["vencimiento"] == (hoy() + timedelta(days=45)).isoformat()
     assert cambios(client, h, antes) == {"115": D("950"), "118": D("152"), "201": D("1102")}
 
     # devolución de 5 piezas buenas: baja la deuda (50 + 8 de IVA)
@@ -272,7 +273,7 @@ def test_asientos_manuales_y_libro_mayor(client, admin, usuario_con_rol):
     assert asiento(client, h_ven, cuadrado).status_code == 403
     assert cambios(client, h, antes) == {"102": D("250"), "401": D("250")}  # lo inválido no dejó rastro
 
-    m = client.get(f"{API}/contabilidad/mayor", params={"cuenta": "102", "desde": date.today().isoformat()}, headers=h).json()
+    m = client.get(f"{API}/contabilidad/mayor", params={"cuenta": "102", "desde": hoy().isoformat()}, headers=h).json()
     assert m["movimientos"][-1]["descripcion"] == "Asiento de prueba" and m["movimientos"][-1]["debe"] == "250.00"
     assert D(m["movimientos"][-1]["saldo"]) == D(m["saldo_final"])
     assert client.get(f"{API}/contabilidad/mayor", params={"cuenta": "98765"}, headers=h).status_code == 404

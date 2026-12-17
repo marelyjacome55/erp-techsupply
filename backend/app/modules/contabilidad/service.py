@@ -10,6 +10,7 @@ from app.core.dinero import CERO
 from app.core.errors import ErrorDeNegocio, NoEncontrado
 from app.core.folios import siguiente_folio
 from app.modules.contabilidad import reglas
+from app.core.fechas import hoy
 
 
 def periodo_para(conn: psycopg.Connection, fecha: date) -> UUID:
@@ -32,7 +33,7 @@ def registrar_asiento(
         reglas.validar_asiento(lineas)
     except ValueError as exc:
         raise ErrorDeNegocio(str(exc), 422) from exc
-    fecha = fecha or date.today()
+    fecha = fecha or hoy()
     codigos = sorted({l["cuenta"] for l in lineas})
     cuentas = {c["codigo"]: c["id"] for c in conn.execute(
         "select id, codigo from plan_cuenta where codigo = any(%s)", [codigos]).fetchall()}
@@ -76,7 +77,7 @@ def cerrar_periodo(conn: psycopg.Connection, periodo_id: UUID) -> dict:
 # ----- reportes -----
 def _filas_balanza(conn: psycopg.Connection, desde: date | None, hasta: date | None) -> list[dict]:
     return conn.execute(
-        "select c.codigo, c.nombre, c.tipo, c.naturaleza, coalesce(sum(l.debe), 0) as debe, coalesce(sum(l.haber), 0) as haber "
+        "select c.codigo, c.nombre, c.tipo, c.naturaleza, coalesce(sum(l.debe), 0.00) as debe, coalesce(sum(l.haber), 0.00) as haber "
         "from plan_cuenta c left join ("
         "  select li.cuenta_id, li.debe, li.haber from linea_asiento li join asiento a on a.id = li.asiento_id "
         "  where (%(desde)s::date is null or a.fecha >= %(desde)s) and (%(hasta)s::date is null or a.fecha <= %(hasta)s)"

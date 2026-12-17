@@ -12,6 +12,7 @@ from app.components.events import suscribir
 from app.core.dinero import iva
 from app.modules.contabilidad import reglas
 from app.modules.contabilidad.service import registrar_asiento
+from app.core.fechas import hoy
 
 
 def al_recibir_mercancia(conn: psycopg.Connection, *, recepcion_id, folio, proveedor_id, monto: Decimal, **_) -> None:
@@ -23,7 +24,7 @@ def al_recibir_mercancia(conn: psycopg.Connection, *, recepcion_id, folio, prove
     dias = reglas.dias_credito(condiciones["condiciones_pago"] if condiciones else None)
     conn.execute(
         "insert into cuenta_pagar (proveedor_id, recepcion_id, folio, vencimiento, monto) values (%s, %s, %s, %s, %s)",
-        [proveedor_id, recepcion_id, folio, date.today() + timedelta(days=dias), monto + iva(monto)],
+        [proveedor_id, recepcion_id, folio, hoy() + timedelta(days=dias), monto + iva(monto)],
     )
 
 
@@ -50,9 +51,19 @@ def al_cobrar(conn: psycopg.Connection, *, folio, monto: Decimal, **_) -> None:
     registrar_asiento(conn, f"Cobro de factura {folio}", reglas.asiento_cobro(monto), referencia=folio)
 
 
+def al_generar_nomina(conn: psycopg.Connection, *, periodo, bruto: Decimal, retenciones: Decimal, neto: Decimal, **_) -> None:
+    """Nómina generada → una póliza del mes, enlazada a cada recibo que aún no tiene póliza."""
+    if bruto <= 0:
+        return
+    asiento = registrar_asiento(conn, f"Nómina {periodo}", reglas.asiento_nomina(bruto, retenciones, neto),
+                                referencia=f"NOMINA-{periodo}")
+    conn.execute("update nomina set asiento_id = %s where periodo = %s and asiento_id is null", [asiento["id"], periodo])
+
+
 def registrar() -> None:
     suscribir("recepcion.registrada", al_recibir_mercancia)
     suscribir("devolucion.registrada", al_devolver_a_proveedor)
     suscribir("venta.facturada", al_facturar)
     suscribir("venta.despachada", al_despachar)
     suscribir("pago.registrado", al_cobrar)
+    suscribir("nomina.generada", al_generar_nomina)

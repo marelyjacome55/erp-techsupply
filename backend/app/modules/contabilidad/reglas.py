@@ -10,6 +10,7 @@ from app.core.dinero import CERO, iva, redondear
 
 BANCOS, CLIENTES, INVENTARIO, IVA_ACREDITABLE = "102", "105", "115", "118"
 PROVEEDORES, IVA_TRASLADADO, VENTAS, COSTO_VENTAS = "201", "208", "401", "501"
+RETENCIONES, SUELDOS = "216", "601"
 
 
 def _debe(cuenta: str, monto: Decimal) -> dict:
@@ -53,6 +54,11 @@ def asiento_cobro(monto: Decimal) -> list[dict]:
 
 def asiento_pago_proveedor(monto: Decimal) -> list[dict]:
     return _sin_ceros([_debe(PROVEEDORES, monto), _haber(BANCOS, monto)])
+
+
+def asiento_nomina(bruto: Decimal, retenciones: Decimal, neto: Decimal) -> list[dict]:
+    """Nómina: gasto de sueldos contra retenciones por enterar y el pago neto en bancos."""
+    return _sin_ceros([_debe(SUELDOS, bruto), _haber(RETENCIONES, retenciones), _haber(BANCOS, neto)])
 
 
 # ----- validación de pólizas -----

@@ -11,6 +11,7 @@ from app.core.errors import ErrorDeNegocio, NoEncontrado
 from app.core.folios import siguiente_folio
 from app.modules.inventario.service import registrar_movimiento
 from app.modules.ventas import reglas
+from app.core.fechas import hoy
 
 
 # ----- utilidades -----
@@ -108,7 +109,7 @@ def detalle_cotizacion(conn: psycopg.Connection, cotizacion_id: UUID) -> dict:
 
 def crear_cotizacion(conn: psycopg.Connection, cliente_id: UUID, vigencia: date, lineas: list[dict]) -> dict:
     _cliente(conn, cliente_id)
-    if not reglas.cotizacion_vigente(vigencia, date.today()):
+    if not reglas.cotizacion_vigente(vigencia, hoy()):
         raise ErrorDeNegocio("La vigencia no puede estar en el pasado", 422)
     lineas = _con_precio(lineas, _productos(conn, lineas))
     cot = conn.execute(
@@ -133,7 +134,7 @@ def convertir_cotizacion(conn: psycopg.Connection, cotizacion_id: UUID, vendedor
         raise NoEncontrado("Cotización no encontrada")
     if cot["estado"] != "abierta":
         raise ErrorDeNegocio(f"La cotización está {cot['estado']}; solo se convierte una abierta", 409)
-    if not reglas.cotizacion_vigente(cot["vigencia"], date.today()):
+    if not reglas.cotizacion_vigente(cot["vigencia"], hoy()):
         raise ErrorDeNegocio("La cotización está vencida", 409)
     lineas = conn.execute(
         "select producto_id, cantidad, precio_unitario from detalle_cotizacion where cotizacion_id = %s", [cotizacion_id]
