@@ -10,7 +10,10 @@ from app.components.auth.router import router as auth_router
 from app.components.auth.security import CurrentUser, current_user
 from app.core.config import get_settings
 from app.core.db import close_pool, get_pool, open_pool
-from app.core.errors import database_error_handler
+from app.core.errors import ErrorDeNegocio, database_error_handler, error_de_negocio_handler
+from app.modules.compras import suscriptores as compras_suscriptores
+from app.modules.compras.router import router as compras_router
+from app.modules.inventario.router import router as inventario_router
 from app.modules.maestra.router import router as maestra_router
 
 
@@ -36,11 +39,15 @@ app.add_middleware(
     allow_headers=["*"],
 )
 app.add_exception_handler(psycopg.Error, database_error_handler)
+app.add_exception_handler(ErrorDeNegocio, error_de_negocio_handler)
+compras_suscriptores.registrar()  # compras reacciona a los cambios de inventario
 
 app.include_router(auth_router)
 
 api = APIRouter(prefix="/api/v1")
 api.include_router(maestra_router)
+api.include_router(compras_router)
+api.include_router(inventario_router)
 
 
 @api.get("/me", tags=["Seguridad"], summary="Datos del usuario autenticado")

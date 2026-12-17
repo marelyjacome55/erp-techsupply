@@ -23,7 +23,7 @@ def ident(nombre: str) -> str:
     return f'"{nombre}"'
 
 
-def _escapar_like(texto: str) -> str:
+def escapar_like(texto: str) -> str:
     return texto.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
 
 
@@ -32,7 +32,7 @@ def condiciones(r: Resource, q: str | None, filtros: Mapping[str, str]) -> tuple
     params: list[Any] = []
     if q and r.searchable:
         partes.append("(" + " or ".join(f"{ident(c)}::text ilike %s" for c in r.searchable) + ")")
-        params += [f"%{_escapar_like(q)}%"] * len(r.searchable)
+        params += [f"%{escapar_like(q)}%"] * len(r.searchable)
     for columna, valor in filtros.items():
         if columna not in r.filterable:
             raise ConsultaInvalida(f"No se puede filtrar por '{columna}'")

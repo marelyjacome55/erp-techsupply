@@ -35,3 +35,21 @@ def database_error_handler(_: Request, exc: psycopg.Error) -> JSONResponse:
     if status == 500:
         log.exception("Error de base de datos", exc_info=exc)
     return JSONResponse(status_code=status, content={"detail": mensaje})
+
+
+class ErrorDeNegocio(Exception):
+    """Una regla del negocio impide la operación (se responde con el código indicado)."""
+
+    def __init__(self, detalle: str, status_code: int = 409) -> None:
+        super().__init__(detalle)
+        self.detalle = detalle
+        self.status_code = status_code
+
+
+class NoEncontrado(ErrorDeNegocio):
+    def __init__(self, detalle: str = "Registro no encontrado") -> None:
+        super().__init__(detalle, 404)
+
+
+def error_de_negocio_handler(_: Request, exc: ErrorDeNegocio) -> JSONResponse:
+    return JSONResponse(status_code=exc.status_code, content={"detail": exc.detalle})

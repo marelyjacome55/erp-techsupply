@@ -7,52 +7,12 @@ import os
 import uuid
 
 import pytest
-from fastapi.testclient import TestClient
 
 pytestmark = pytest.mark.skipif(
     not os.getenv("TEST_DATABASE_URL"), reason="Define TEST_DATABASE_URL para correr estas pruebas"
 )
 
 from app.core.db import get_pool  # noqa: E402
-from app.main import app  # noqa: E402
-
-
-@pytest.fixture
-def prefijo():
-    return "T" + uuid.uuid4().hex[:8].upper()
-
-
-@pytest.fixture
-def client():
-    with TestClient(app) as c:
-        yield c
-
-
-def _crear_usuario(rol: str) -> str:
-    uid = str(uuid.uuid4())
-    with get_pool().connection() as conn:
-        conn.execute("insert into auth.users(id) values (%s)", [uid])
-        conn.execute("insert into usuario(id, email, nombre) values (%s, %s, %s)", [uid, f"{uid}@erp.test", rol])
-        conn.execute(
-            "insert into usuario_rol(usuario_id, rol_id) select %s, id from rol where nombre = %s", [uid, rol]
-        )
-    return uid
-
-
-@pytest.fixture
-def admin(client, firmar):
-    uid = _crear_usuario("admin")
-    yield uid, {"Authorization": f"Bearer {firmar(uid)}"}
-    with get_pool().connection() as conn:
-        conn.execute("delete from auth.users where id = %s", [uid])
-
-
-@pytest.fixture
-def vendedor(client, firmar):
-    uid = _crear_usuario("vendedor")
-    yield uid, {"Authorization": f"Bearer {firmar(uid)}"}
-    with get_pool().connection() as conn:
-        conn.execute("delete from auth.users where id = %s", [uid])
 
 
 @pytest.fixture(autouse=True)

@@ -12,6 +12,8 @@ class Resource:
     soft_delete: bool = False  # True: DELETE solo marca activo = false
     read_roles: tuple[str, ...] = ()  # vacío = cualquier usuario autenticado
     write_roles: tuple[str, ...] = ()  # además del admin
+    read_only: bool = False  # True: solo genera los endpoints de consulta
+    detail: bool = True  # False: no genera GET /{id} (se escribe a mano)
 
     def __post_init__(self) -> None:
         if self.default_sort.lstrip("-") not in self.sortable:

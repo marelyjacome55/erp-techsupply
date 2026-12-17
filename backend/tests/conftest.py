@@ -35,3 +35,55 @@ def firmar(llave_ec, monkeypatch):
         return jwt.encode(carga, llave_ec, algorithm="ES256")
 
     return _firmar
+
+
+# ---------- fixtures para las pruebas de integración (solo con TEST_DATABASE_URL) ----------
+import uuid
+
+from fastapi.testclient import TestClient
+
+from app.core.db import get_pool
+from app.main import app
+
+
+@pytest.fixture
+def prefijo():
+    return "T" + uuid.uuid4().hex[:8].upper()
+
+
+@pytest.fixture
+def client():
+    with TestClient(app) as c:
+        yield c
+
+
+@pytest.fixture
+def usuario_con_rol(client, firmar):
+    """Devuelve una función que crea un usuario con el rol indicado: (id, encabezados)."""
+    creados: list[str] = []
+
+    def _crear(rol: str):
+        uid = str(uuid.uuid4())
+        creados.append(uid)
+        with get_pool().connection() as conn:
+            conn.execute("insert into auth.users(id) values (%s)", [uid])
+            conn.execute("insert into usuario(id, email, nombre) values (%s, %s, %s)", [uid, f"{uid}@erp.test", rol])
+            conn.execute(
+                "insert into usuario_rol(usuario_id, rol_id) select %s, id from rol where nombre = %s", [uid, rol]
+            )
+        return uid, {"Authorization": f"Bearer {firmar(uid)}"}
+
+    yield _crear
+    with get_pool().connection() as conn:
+        for uid in creados:
+            conn.execute("delete from auth.users where id = %s", [uid])
+
+
+@pytest.fixture
+def admin(usuario_con_rol):
+    return usuario_con_rol("admin")
+
+
+@pytest.fixture
+def vendedor(usuario_con_rol):
+    return usuario_con_rol("vendedor")

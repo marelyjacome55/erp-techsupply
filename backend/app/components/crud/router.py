@@ -1,7 +1,8 @@
 """C-07 CRUD genérico: fábrica de routers (patrón Factory).
 
-Con un Resource y sus esquemas de validación genera los 5 endpoints estándar:
+Con un Resource y sus esquemas de validación genera los endpoints estándar:
 listar (con búsqueda, filtros, orden y paginación), obtener, crear, actualizar y eliminar.
+Si el recurso es de solo lectura, únicamente genera listar y obtener.
 """
 from typing import Generic, TypeVar
 from uuid import UUID
@@ -11,8 +12,8 @@ from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
 from pydantic import BaseModel
 
 from app.components.auth.security import current_user, require_roles
-from app.components.crud.repository import CrudRepository
 from app.components.crud.queries import ConsultaInvalida
+from app.components.crud.repository import CrudRepository
 from app.components.crud.resource import Resource
 from app.core.deps import get_conn
 
@@ -27,10 +28,11 @@ class Page(BaseModel, Generic[T]):
     offset: int
 
 
-def crud_router(*, resource: Resource, prefix: str, tag: str, create_schema, update_schema, read_schema) -> APIRouter:
+def crud_router(
+    *, resource: Resource, prefix: str, tag: str, read_schema, create_schema=None, update_schema=None
+) -> APIRouter:
     router = APIRouter(prefix=prefix, tags=[tag])
     puede_leer = [Depends(require_roles(*resource.read_roles) if resource.read_roles else current_user)]
-    puede_escribir = [Depends(require_roles(*resource.write_roles))]
     nombre = resource.table.replace("_", " ")
 
     def repo(conn: psycopg.Connection) -> CrudRepository:
@@ -55,12 +57,19 @@ def crud_router(*, resource: Resource, prefix: str, tag: str, create_schema, upd
             raise HTTPException(422, str(exc)) from exc
         return {"items": items, "total": total, "limit": limit, "offset": offset}
 
-    @router.get("/{item_id}", response_model=read_schema, dependencies=puede_leer, summary=f"Obtener ({nombre})")
-    def obtener(item_id: UUID, conn: psycopg.Connection = Depends(get_conn)):
-        fila = repo(conn).obtener(item_id)
-        if fila is None:
-            raise HTTPException(404, "Registro no encontrado")
-        return fila
+    if resource.detail:
+
+        @router.get("/{item_id}", response_model=read_schema, dependencies=puede_leer, summary=f"Obtener ({nombre})")
+        def obtener(item_id: UUID, conn: psycopg.Connection = Depends(get_conn)):
+            fila = repo(conn).obtener(item_id)
+            if fila is None:
+                raise HTTPException(404, "Registro no encontrado")
+            return fila
+
+    if resource.read_only:
+        return router
+
+    puede_escribir = [Depends(require_roles(*resource.write_roles))]
 
     @router.post("", response_model=read_schema, status_code=201, dependencies=puede_escribir, summary=f"Crear ({nombre})")
     def crear(payload: create_schema, conn: psycopg.Connection = Depends(get_conn)):
