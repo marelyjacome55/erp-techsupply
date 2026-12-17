@@ -30,3 +30,34 @@ class SupabaseAuth:
             "token_type": "bearer",
             "expires_in": datos.get("expires_in"),
         }
+
+    # ----- administración de cuentas (usa la llave secreta; solo se invoca desde el backend) -----
+    @staticmethod
+    def _admin() -> tuple[str, dict]:
+        s = get_settings()
+        if not s.supabase_secret_key:
+            raise HTTPException(500, "Falta SUPABASE_SECRET_KEY en el archivo .env")
+        base = f"{s.supabase_url.rstrip('/')}/auth/v1/admin/users"
+        return base, {"apikey": s.supabase_secret_key, "Authorization": f"Bearer {s.supabase_secret_key}"}
+
+    def crear_usuario(self, email: str, password: str) -> str:
+        base, headers = self._admin()
+        try:
+            r = httpx.post(base, headers=headers, timeout=10,
+                           json={"email": email, "password": password, "email_confirm": True})
+        except httpx.HTTPError as exc:
+            raise HTTPException(502, "No se pudo contactar al servicio de autenticación") from exc
+        if r.status_code in (409, 422) and any(p in r.text.lower() for p in ("email_exists", "already", "registered")):
+            raise HTTPException(409, "Ya existe una cuenta con ese correo")
+        if r.status_code == 422:
+            raise HTTPException(422, "El proveedor de identidad rechazó el correo o la contraseña")
+        if r.status_code not in (200, 201):
+            raise HTTPException(502, "El servicio de autenticación respondió con un error")
+        return r.json()["id"]
+
+    def eliminar_usuario(self, user_id: str) -> None:
+        base, headers = self._admin()
+        try:
+            httpx.delete(f"{base}/{user_id}", headers=headers, timeout=10)
+        except httpx.HTTPError:
+            pass  # mejor esfuerzo: si falla, la cuenta huérfana se puede borrar desde el panel de Supabase

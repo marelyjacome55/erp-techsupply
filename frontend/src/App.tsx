@@ -12,6 +12,7 @@ import { Cotizaciones, CuentasPorCobrar, Facturas, OrdenesVenta } from './pages/
 import { Asientos, Balanza, CuentasPorPagar, EstadosFinancieros, Mayor, Periodos, PlanCuentas, Presupuestos } from './pages/Contabilidad'
 import { Asistencia, Nomina, Vacaciones } from './pages/RRHH'
 import Reportes from './pages/Reportes'
+import { Auditoria, Usuarios } from './pages/Seguridad'
 
 const CONTA = ['contador', 'gerente']
 
@@ -55,6 +56,8 @@ export default function App() {
         <Route path="rrhh/asistencia" element={g(['rrhh', 'gerente'], <Asistencia />)} />
         <Route path="rrhh/vacaciones" element={g(['rrhh', 'gerente'], <Vacaciones />)} />
         <Route path="rrhh/nomina" element={g(['rrhh', ...CONTA], <Nomina />)} />
+        <Route path="seguridad/usuarios" element={g(['admin'], <Usuarios />)} />
+        <Route path="seguridad/auditoria" element={g(CONTA, <Auditoria />)} />
         <Route path="reportes" element={g(['rrhh', 'almacenista', ...CONTA], <Reportes />)} />
         <Route path="*" element={<Alert kind="warn">La página no existe.</Alert>} />
       </Route>

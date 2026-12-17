@@ -74,6 +74,13 @@ export const MENU: GrupoMenu[] = [
       { to: '/rrhh/nomina', label: 'Nómina', roles: ['rrhh', ...GERENCIA] },
     ],
   },
+  {
+    titulo: 'Seguridad',
+    items: [
+      { to: '/seguridad/usuarios', label: 'Usuarios', roles: ['admin'] },
+      { to: '/seguridad/auditoria', label: 'Auditoría', roles: GERENCIA },
+    ],
+  },
   { titulo: 'Reportes', items: [{ to: '/reportes', label: 'Centro de reportes', roles: ['rrhh', 'almacenista', ...GERENCIA] }] },
 ]
 

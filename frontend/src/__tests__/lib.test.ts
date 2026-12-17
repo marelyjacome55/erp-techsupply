@@ -118,3 +118,16 @@ describe('asiento manual', () => {
     expect(totalesAsiento([{ cuenta: '1', debe: '0.1', haber: '' }, { cuenta: '1', debe: '0.2', haber: '' }, { cuenta: '2', debe: '', haber: '0.3' }]).cuadra).toBe(true)
   })
 })
+
+import { validarUsuario } from '../pages/Seguridad'
+describe('alta de usuarios', () => {
+  const ok = { email: 'a@b.com', nombre: 'Ana', password: '12345678', roles: ['vendedor'] }
+  it('acepta datos completos', () => expect(validarUsuario(ok, true)).toBeNull())
+  it('valida correo, nombre, contraseña y roles', () => {
+    expect(validarUsuario({ ...ok, email: 'sin-arroba' }, true)).toMatch(/correo/)
+    expect(validarUsuario({ ...ok, nombre: ' ' }, true)).toMatch(/nombre/)
+    expect(validarUsuario({ ...ok, password: 'corta' }, true)).toMatch(/8 caracteres/)
+    expect(validarUsuario({ ...ok, roles: [] }, true)).toMatch(/rol/)
+  })
+  it('al editar no exige correo ni contraseña', () => expect(validarUsuario({ ...ok, email: '', password: '' }, false)).toBeNull())
+})

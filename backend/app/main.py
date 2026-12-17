@@ -19,6 +19,7 @@ from app.modules.inventario.router import router as inventario_router
 from app.modules.maestra.router import router as maestra_router
 from app.modules.reportes.router import router as reportes_router
 from app.modules.rrhh.router import router as rrhh_router
+from app.modules.seguridad.router import router as seguridad_router
 from app.modules.ventas.router import router as ventas_router
 
 
@@ -58,6 +59,7 @@ api.include_router(ventas_router)
 api.include_router(contabilidad_router)
 api.include_router(rrhh_router)
 api.include_router(reportes_router)
+api.include_router(seguridad_router)
 
 
 @api.get("/me", tags=["Seguridad"], summary="Datos del usuario autenticado")
