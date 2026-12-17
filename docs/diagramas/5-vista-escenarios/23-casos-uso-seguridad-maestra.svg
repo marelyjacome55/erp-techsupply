@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="803" viewBox="0 0 780 803"><rect width="100%" height="100%" fill="#FFFFFF"/><rect x="200" y="62" width="380" height="352" rx="4" fill="#FFF1F2" stroke="#334155" stroke-width="1.3"/>
+<text x="212.0" y="81" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Seguridad</text>
+<rect x="200" y="430" width="380" height="250" rx="4" fill="#EFF6FF" stroke="#334155" stroke-width="1.3"/>
+<text x="568.0" y="449" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0F172A">Gestión Maestra</text>
+<path d="M94,184 L286.4,150.2" stroke="#B91C1C" stroke-width="1.7" fill="none"/>
+<path d="M94,184 L288.5,220.8" stroke="#B91C1C" stroke-width="1.7" fill="none"/>
+<path d="M94,413 L292.1,370.8" stroke="#475569" stroke-width="1.7" fill="none"/>
+<path d="M94,413 L304.3,474.8" stroke="#475569" stroke-width="1.7" fill="none"/>
+<path d="M94,518 L310.3,591.1" stroke="#C2610C" stroke-width="1.7" fill="none"/>
+<path d="M94,608 L270.8,614.0" stroke="#15803D" stroke-width="1.7" fill="none"/>
+<path d="M94,698 L300.8,642.1" stroke="#7E22CE" stroke-width="1.7" fill="none"/>
+<path d="M686,108 L505.8,122.6" stroke="#1D4ED8" stroke-width="1.7" fill="none"/>
+<path d="M686,203 L483.7,154.5" stroke="#0E7490" stroke-width="1.7" fill="none"/>
+<path d="M686,318 L480.2,263.8" stroke="#334155" stroke-width="1.7" fill="none"/>
+<path d="M686,318 L502.9,337.8" stroke="#334155" stroke-width="1.7" fill="none"/>
+<path d="M686,616 L510.0,617.2" stroke="#BE185D" stroke-width="1.7" fill="none"/>
+<ellipse cx="390" cy="132" rx="120.0" ry="36.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="390.0" y="129.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-18</text>
+<text x="390.0" y="144.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Consulta de auditoría</text>
+<ellipse cx="390" cy="240" rx="120.0" ry="36.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="390.0" y="229.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-17</text>
+<text x="390.0" y="245.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Administración de usuarios y</text>
+<text x="390.0" y="260.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">roles</text>
+<ellipse cx="390" cy="350" rx="120.0" ry="36.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="390.0" y="347.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-00</text>
+<text x="390.0" y="362.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Inicio de sesión</text>
+<ellipse cx="390" cy="500" rx="120.0" ry="36.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="390.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-02</text>
+<text x="390.0" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Consulta y filtrado</text>
+<ellipse cx="390" cy="618" rx="120.0" ry="36.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="390.0" y="615.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-01</text>
+<text x="390.0" y="630.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Gestión de catálogos</text>
+<g fill="#FFFFFF" stroke="#B91C1C" stroke-width="2"><circle cx="75" cy="167" r="7.5"/><path d="M75,175 V193 M62,182 H88 M75,193 L65,207 M75,193 L85,207" fill="none"/></g>
+<text x="75.0" y="222" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#B91C1C">Administrador</text>
+<g fill="#FFFFFF" stroke="#475569" stroke-width="2"><circle cx="75" cy="396" r="7.5"/><path d="M75,404 V422 M62,411 H88 M75,422 L65,436 M75,422 L85,436" fill="none"/></g>
+<text x="75.0" y="451" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">Usuario</text>
+<text x="75.0" y="465" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#475569">del ERP</text>
+<g fill="#FFFFFF" stroke="#C2610C" stroke-width="2"><circle cx="75" cy="501" r="7.5"/><path d="M75,509 V527 M62,516 H88 M75,527 L65,541 M75,527 L85,541" fill="none"/></g>
+<text x="75.0" y="556" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#C2610C">Comprador</text>
+<g fill="#FFFFFF" stroke="#15803D" stroke-width="2"><circle cx="75" cy="591" r="7.5"/><path d="M75,599 V617 M62,606 H88 M75,617 L65,631 M75,617 L85,631" fill="none"/></g>
+<text x="75.0" y="646" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803D">Almacenista</text>
+<g fill="#FFFFFF" stroke="#7E22CE" stroke-width="2"><circle cx="75" cy="681" r="7.5"/><path d="M75,689 V707 M62,696 H88 M75,707 L65,721 M75,707 L85,721" fill="none"/></g>
+<text x="75.0" y="736" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">Vendedor</text>
+<g fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"><circle cx="705" cy="91" r="7.5"/><path d="M705,99 V117 M692,106 H718 M705,117 L695,131 M705,117 L715,131" fill="none"/></g>
+<text x="705.0" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1D4ED8">Gerente</text>
+<g fill="#FFFFFF" stroke="#0E7490" stroke-width="2"><circle cx="705" cy="186" r="7.5"/><path d="M705,194 V212 M692,201 H718 M705,212 L695,226 M705,212 L715,226" fill="none"/></g>
+<text x="705.0" y="241" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0E7490">Contador</text>
+<g fill="#FFFFFF" stroke="#334155" stroke-width="2"><circle cx="705" cy="301" r="7.5"/><path d="M705,309 V327 M692,316 H718 M705,327 L695,341 M705,327 L715,341" fill="none"/></g>
+<text x="705.0" y="356" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#334155">Supabase Auth</text>
+<g fill="#FFFFFF" stroke="#BE185D" stroke-width="2"><circle cx="705" cy="599" r="7.5"/><path d="M705,607 V625 M692,614 H718 M705,625 L695,639 M705,625 L715,639" fill="none"/></g>
+<text x="705.0" y="654" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#BE185D">RRHH</text>
+<text x="390.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="390.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Casos de Uso: Seguridad y Gestión Maestra</text>
+<text x="20.0" y="759" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Supabase Auth es un servicio externo: valida las cuentas y emite los tokens de sesión.</text>
+<text x="20.0" y="776" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">CU-01: cada rol edita solo los catálogos de su área. CU-02: los empleados solo los ven RRHH, gerente y contador.</text>
+<text x="20.0" y="793" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Todos los casos de uso requieren haber iniciado sesión (CU-00). El Administrador puede ejecutar todos los casos de uso.</text></svg>

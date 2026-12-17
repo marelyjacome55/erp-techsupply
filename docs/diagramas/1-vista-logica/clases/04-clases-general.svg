@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1074" viewBox="0 0 800 1074"><rect width="100%" height="100%" fill="#FFFFFF"/><path d="M236,153.0 L176,153.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,159.0 L176,153.0 L187,147.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,297.0 L176,297.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,303.0 L176,297.0 L187,291.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,460.0 L176,460.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,466.0 L176,460.0 L187,454.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,642.0 L176,642.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,648.0 L176,642.0 L187,636.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,824.0 L176,824.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,830.0 L176,824.0 L187,818.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,968.0 L176,968.0" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M187,974.0 L176,968.0 L187,962.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M660,760 L660,706" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M666,717 L660,706 L654,717" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M660,942 L660,888" fill="none" stroke="#334155" stroke-width="1.7" stroke-dasharray="7 5"/><path d="M666,899 L660,888 L654,899" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M236,108 V83 H339 V108" fill="#E2E8F0" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="108" width="544" height="90" fill="#E2E8F0" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="101" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Seguridad</text>
+<rect x="247" y="119" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="139" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Usuario</text>
+<rect x="424" y="119" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="139" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Rol</text>
+<rect x="601" y="119" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="139" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Permiso</text>
+<rect x="247" y="157" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="177" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">UsuarioRol</text>
+<rect x="424" y="157" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="177" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">RolPermiso</text>
+<rect x="601" y="157" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="177" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Auditoria</text>
+<path d="M236,252 V227 H348 V252" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="252" width="544" height="90" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="245" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Inventario</text>
+<rect x="247" y="263" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="283" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Stock</text>
+<rect x="424" y="263" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="283" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Movimiento</text>
+<rect x="601" y="263" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="283" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Conteo</text>
+<rect x="247" y="301" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="321" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleConteo</text>
+<rect x="424" y="301" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="321" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Alerta</text>
+<path d="M236,396 V371 H312 V396" fill="#DBEAFE" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="396" width="544" height="128" fill="#DBEAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="389" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Ventas</text>
+<rect x="247" y="407" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="427" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Cotizacion</text>
+<rect x="424" y="407" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="427" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleCotizacion</text>
+<rect x="601" y="407" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="427" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">OrdenVenta</text>
+<rect x="247" y="445" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="465" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleOV</text>
+<rect x="424" y="445" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="465" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Factura</text>
+<rect x="601" y="445" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="465" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Pago</text>
+<rect x="247" y="483" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="503" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Envio</text>
+<path d="M236,578 V553 H321 V578" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="578" width="544" height="128" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="571" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Compras</text>
+<rect x="247" y="589" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="609" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Requisicion</text>
+<rect x="424" y="589" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="609" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">OrdenCompra</text>
+<rect x="601" y="589" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="609" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleOC</text>
+<rect x="247" y="627" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="647" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Recepcion</text>
+<rect x="424" y="627" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="647" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleRecepcion</text>
+<rect x="601" y="627" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="647" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DevolucionCompra</text>
+<rect x="247" y="665" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="685" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">HistorialPrecio</text>
+<path d="M236,760 V735 H366 V760" fill="#EDE9FE" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="760" width="544" height="128" fill="#EDE9FE" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="753" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Contabilidad</text>
+<rect x="247" y="771" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="791" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">PlanCuenta</text>
+<rect x="424" y="771" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="791" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Periodo</text>
+<rect x="601" y="771" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="791" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Asiento</text>
+<rect x="247" y="809" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="829" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">LineaAsiento</text>
+<rect x="424" y="809" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="829" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Presupuesto</text>
+<rect x="601" y="809" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="829" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">CuentaPagar</text>
+<rect x="247" y="847" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="867" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">PagoProveedor</text>
+<path d="M236,942 V917 H402 V942" fill="#FCE7F3" stroke="#334155" stroke-width="1.3"/>
+<rect x="236" y="942" width="544" height="52" fill="#FCE7F3" stroke="#334155" stroke-width="1.3"/>
+<text x="246" y="935" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Recursos Humanos</text>
+<rect x="247" y="953" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="331.0" y="973" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Asistencia</text>
+<rect x="424" y="953" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="508.0" y="973" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Vacacion</text>
+<rect x="601" y="953" width="168" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="685.0" y="973" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Nomina</text>
+<path d="M20,108 V83 H162 V108" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="108" width="156" height="886" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="30" y="101" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">Gestión Maestra</text>
+<rect x="30" y="169" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="189" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Proveedor</text>
+<rect x="30" y="291" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="311" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Producto</text>
+<rect x="30" y="414" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="434" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Cliente</text>
+<rect x="30" y="536" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="556" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Almacen</text>
+<rect x="30" y="658" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="678" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">RutaEntrega</text>
+<rect x="30" y="781" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="801" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Departamento</text>
+<rect x="30" y="903" width="136" height="30" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="98.0" y="923" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Empleado</text>
+<text x="400.0" y="32" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="400.0" y="57" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Mapa General de Clases del Dominio (42 clases)</text>
+<text x="20" y="1020" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Flecha punteada: alguna clase del paquete de origen se asocia con una del paquete de destino.</text>
+<text x="20" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Contabilidad a Compras: CuentaPagar con Recepcion. Recursos Humanos a Contabilidad: Nomina con Asiento.</text>
+<text x="20" y="1060" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Reportes no tiene clases propias: solo consulta las de otros módulos.</text></svg>

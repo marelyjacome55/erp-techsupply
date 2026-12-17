@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="1088" viewBox="0 0 820 1088"><rect width="100%" height="100%" fill="#FFFFFF"/><text x="410.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="410.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Secuencia: Nómina y su Póliza Contable</text>
+<path d="M45,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g stroke="#334155" stroke-width="1.6" fill="none"><circle cx="45" cy="66" r="8"/><path d="M45,74 V92 M33,80 H57 M45,92 l-9,12 M45,92 l9,12"/></g>
+<text x="45.0" y="119" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Usuario</text>
+<path d="M165,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="128.8" y="62" width="72.5" height="60" fill="#DBEAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="165.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Frontend</text>
+<text x="165.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">React</text>
+<path d="M345,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="298.2" y="62" width="93.6" height="60" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="345.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">RRHH</text>
+<text x="345.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">router + service</text>
+<path d="M495,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="445.6" y="62" width="98.8" height="60" fill="#FFEDD5" stroke="#334155" stroke-width="1.3"/>
+<text x="495.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">events (C-05)</text>
+<text x="495.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">bus de eventos</text>
+<path d="M630,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="582.1" y="62" width="95.7" height="60" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="630.0" y="81" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Contabilidad</text>
+<text x="630.0" y="98" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">suscriptores</text>
+<text x="630.0" y="112" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">+ service</text>
+<path d="M760,122 V1022" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="707.2" y="62" width="105.5" height="60" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="760.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Base de datos</text>
+<text x="760.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">PostgreSQL</text>
+<rect x="755" y="281" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="340" y="229" width="10" height="168" fill="#FFFFFF" stroke="#334155"/>
+<rect x="160" y="176" width="10" height="260" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="564" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="733" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="858" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="911" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="625" y="819" width="10" height="100" fill="#FFFFFF" stroke="#334155"/>
+<rect x="490" y="780" width="10" height="139" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="938" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="340" y="512" width="10" height="456" fill="#FFFFFF" stroke="#334155"/>
+<rect x="160" y="487" width="10" height="528" fill="#FFFFFF" stroke="#334155"/>
+<rect x="10" y="133" width="800" height="22" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="20.0" y="149" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">1. Vista previa (rol RRHH, gerente o contador)</text>
+<path d="M50,178 H160" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M170,231 H340" stroke="#334155" stroke-width="1.4" fill="none"/>
+<rect x="305" y="237" width="491" height="22" fill="#FFFFFF" stroke="#334155"/><path d="M305,237 h36 v10 l-8,8 h-28 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="311.0" y="250" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">ref</text>
+<text x="560.5" y="252" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">Verificar sesión y rol (D-Secuencia-0)</text>
+<path d="M350,283 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M755,308 H350" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M350,343 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<rect x="295" y="318" width="507" height="52" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M340,394 H170" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M160,433 H50" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="10" y="444" width="800" height="22" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="20.0" y="460" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">2. Generar la nómina (rol RRHH)</text>
+<path d="M50,489 H160" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M170,514 H340" stroke="#334155" stroke-width="1.4" fill="none"/>
+<rect x="305" y="520" width="491" height="22" fill="#FFFFFF" stroke="#334155"/><path d="M305,520 h36 v10 l-8,8 h-28 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="311.0" y="533" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">ref</text>
+<text x="560.5" y="535" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">Verificar sesión y rol (D-Secuencia-0)</text>
+<path d="M350,566 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M350,578 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M340,666 H170" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M350,735 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<rect x="295" y="697" width="507" height="47" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M350,782 H490" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M500,821 H625" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M635,860 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M635,913 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M350,940 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M340,965 H170" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="105" y="614" width="705" height="360" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M105,675 H810" stroke="#64748B" stroke-dasharray="7 5"/>
+<path d="M160,1012 H50" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="58.2" y="159" width="93.6" height="15" fill="#FFFFFF"/>
+<rect x="232.4" y="184" width="45.2" height="15" fill="#FFFFFF"/>
+<rect x="194.1" y="198" width="121.8" height="15" fill="#FFFFFF"/>
+<rect x="193.6" y="212" width="122.9" height="15" fill="#FFFFFF"/>
+<rect x="361.6" y="264" width="381.9" height="15" fill="#FFFFFF"/>
+<rect x="468.9" y="289" width="167.3" height="15" fill="#FFFFFF"/>
+<rect x="342.3" y="320.5" width="102.6" height="14.5" fill="#FFFFFF"/>
+<rect x="379.0" y="337" width="368.5" height="15" fill="#FFFFFF"/>
+<rect x="172.8" y="375" width="164.4" height="15" fill="#FFFFFF"/>
+<rect x="58.6" y="400" width="92.8" height="15" fill="#FFFFFF"/>
+<rect x="85.3" y="414" width="39.4" height="15" fill="#FFFFFF"/>
+<rect x="67.2" y="470" width="75.5" height="15" fill="#FFFFFF"/>
+<rect x="189.9" y="495" width="130.2" height="15" fill="#FFFFFF"/>
+<rect x="394.4" y="547" width="316.2" height="15" fill="#FFFFFF"/>
+<rect x="379.0" y="572" width="334.0" height="15" fill="#FFFFFF"/>
+<rect x="379.0" y="587" width="95.8" height="15" fill="#FFFFFF"/>
+<rect x="141.0" y="616.5" width="154.0" height="14.5" fill="#FFFFFF"/>
+<rect x="176.4" y="633" width="157.2" height="15" fill="#FFFFFF"/>
+<rect x="225.5" y="647" width="58.9" height="15" fill="#FFFFFF"/>
+<rect x="115.0" y="677.5" width="135.3" height="14.5" fill="#FFFFFF"/>
+<rect x="342.3" y="699.5" width="142.9" height="14.5" fill="#FFFFFF"/>
+<rect x="492.9" y="716" width="119.1" height="15" fill="#FFFFFF"/>
+<rect x="384.4" y="749" width="71.2" height="15" fill="#FFFFFF"/>
+<rect x="367.4" y="763" width="105.2" height="15" fill="#FFFFFF"/>
+<rect x="515.0" y="788" width="95.1" height="15" fill="#FFFFFF"/>
+<rect x="534.9" y="802" width="55.3" height="15" fill="#FFFFFF"/>
+<rect x="658.4" y="827" width="73.1" height="15" fill="#FFFFFF"/>
+<rect x="647.8" y="841" width="94.3" height="15" fill="#FFFFFF"/>
+<rect x="656.3" y="866" width="77.4" height="15" fill="#FFFFFF"/>
+<rect x="671.7" y="880" width="46.6" height="15" fill="#FFFFFF"/>
+<rect x="659.0" y="894" width="71.9" height="15" fill="#FFFFFF"/>
+<rect x="399.1" y="921" width="306.9" height="15" fill="#FFFFFF"/>
+<rect x="177.8" y="946" width="154.3" height="15" fill="#FFFFFF"/>
+<rect x="70.1" y="979" width="69.7" height="15" fill="#FFFFFF"/>
+<rect x="76.3" y="993" width="57.5" height="15" fill="#FFFFFF"/>
+<text x="105.0" y="171" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">1. Elegir el mes</text>
+<path d="M151,173.5 L160,178 L151,182.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="255.0" y="196" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">2. GET</text>
+<text x="255.0" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">/rrhh/nomina-calculo</text>
+<text x="255.0" y="224" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">?periodo=AAAA-MM</text>
+<path d="M331,226.5 L340,231 L331,235.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="552.5" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">3. Leer empleados activos, faltas del mes y comisiones de ventas</text>
+<path d="M746,278.5 L755,283 L746,287.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="552.5" y="301" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">4. salario, faltas, comisiones</text>
+<path d="M359,303.5 L350,308 L359,312.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M295,318 h41.321875 v10 l-8,8 h-33.321875 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="301.0" y="331" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">loop</text>
+<text x="344.3" y="332" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[cada empleado]</text>
+<path d="M360,356.5 L351,361 L360,365.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="381.0" y="349" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">5. calcular_nomina(): sueldo - faltas + comisiones - retenciones</text>
+<text x="255.0" y="387" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">6. 200 Cálculo (sin guardar)</text>
+<path d="M179,389.5 L170,394 L179,398.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="105.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">7. Mostrar vista</text>
+<text x="105.0" y="426" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">previa</text>
+<path d="M59,428.5 L50,433 L59,437.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="105.0" y="482" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">8. Confirmar</text>
+<path d="M151,484.5 L160,489 L151,493.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="255.0" y="507" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">9. POST /rrhh/nomina</text>
+<path d="M331,509.5 L340,514 L331,518.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="552.5" y="559" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">10. Bloquear el periodo (una sola generación a la vez)</text>
+<path d="M746,561.5 L755,566 L746,570.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<path d="M360,591.5 L351,596 L360,600.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="381.0" y="584" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">11. Recalcular y descartar a los empleados que ya tienen</text>
+<text x="381.0" y="599" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">nómina del mes</text>
+<path d="M105,614 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="111.0" y="627" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="143.0" y="628" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[no hay nóminas nuevas]</text>
+<text x="255.0" y="645" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">12. 409 La nómina ya está</text>
+<text x="255.0" y="659" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">generada</text>
+<path d="M179,661.5 L170,666 L179,670.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="117.0" y="689" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[hay nóminas nuevas]</text>
+<path d="M295,697 h41.321875 v10 l-8,8 h-33.321875 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="301.0" y="710" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">loop</text>
+<text x="344.3" y="711" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[cada empleado nuevo]</text>
+<text x="552.5" y="728" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">13. INSERT nomina</text>
+<path d="M746,730.5 L755,735 L746,739.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="420.0" y="761" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">14. publicar</text>
+<text x="420.0" y="775" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">nomina.generada</text>
+<path d="M481,777.5 L490,782 L481,786.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="562.5" y="800" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">15. al_generar_</text>
+<text x="562.5" y="814" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">nomina()</text>
+<path d="M616,816.5 L625,821 L616,825.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="695.0" y="839" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">16. INSERT</text>
+<text x="695.0" y="853" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">asiento y líneas</text>
+<path d="M746,855.5 L755,860 L746,864.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="695.0" y="878" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">17. UPDATE</text>
+<text x="695.0" y="892" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">nomina</text>
+<text x="695.0" y="906" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">(asiento_id)</text>
+<path d="M746,908.5 L755,913 L746,917.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="552.5" y="933" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">18. COMMIT (la base comprueba que debe = haber)</text>
+<path d="M746,935.5 L755,940 L746,944.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="255.0" y="958" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">19. 201 Nómina generada</text>
+<path d="M179,960.5 L170,965 L179,969.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="105.0" y="991" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">20. Mostrar</text>
+<text x="105.0" y="1005" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">resultado</text>
+<path d="M59,1007.5 L50,1012 L59,1016.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="20.0" y="1040" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Póliza: cargo a Sueldos, abono a Retenciones y Bancos. Un mes futuro se rechaza con 422.</text>
+<text x="20.0" y="1056" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Todo lo que ocurre antes del COMMIT es una sola transacción: si algo falla, se revierte completo.</text>
+<text x="20.0" y="1072" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Flecha continua: llamada síncrona. Flecha punteada: respuesta.</text></svg>

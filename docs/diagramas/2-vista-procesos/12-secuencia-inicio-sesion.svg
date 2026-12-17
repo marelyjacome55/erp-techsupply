@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="996" viewBox="0 0 820 996"><rect width="100%" height="100%" fill="#FFFFFF"/><text x="410.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="410.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Secuencia: Inicio de Sesión y Control de Acceso</text>
+<path d="M45,122 V946" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g stroke="#334155" stroke-width="1.6" fill="none"><circle cx="45" cy="66" r="8"/><path d="M45,74 V92 M33,80 H57 M45,92 l-9,12 M45,92 l9,12"/></g>
+<text x="45.0" y="119" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Usuario</text>
+<path d="M185,122 V946" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="148.8" y="62" width="72.5" height="60" fill="#DBEAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="185.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Frontend</text>
+<text x="185.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">React</text>
+<path d="M400,122 V946" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="351.6" y="62" width="96.8" height="60" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="400.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">auth (C-01)</text>
+<text x="400.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">router + security</text>
+<path d="M590,122 V946" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="534.1" y="62" width="111.8" height="60" fill="#F3E8FF" stroke="#334155" stroke-width="1.3"/>
+<text x="590.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Supabase Auth</text>
+<text x="590.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">servicio externo</text>
+<path d="M745,122 V946" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="692.2" y="62" width="105.5" height="60" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="745.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Base de datos</text>
+<text x="745.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">PostgreSQL</text>
+<rect x="585" y="254" width="10" height="53" fill="#FFFFFF" stroke="#334155"/>
+<rect x="395" y="215" width="10" height="240" fill="#FFFFFF" stroke="#334155"/>
+<rect x="740" y="745" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="395" y="553" width="10" height="368" fill="#FFFFFF" stroke="#334155"/>
+<rect x="180" y="190" width="10" height="750" fill="#FFFFFF" stroke="#334155"/>
+<rect x="10" y="133" width="800" height="22" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="20.0" y="149" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">1. Iniciar sesión</text>
+<path d="M50,192 H180" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M190,217 H395" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M405,256 H585" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M585,304 H405" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M395,329 H190" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M190,341 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M585,413 H405" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M395,452 H190" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M180,477 H50" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="12" y="266" width="638" height="220" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M12,376 H650" stroke="#64748B" stroke-dasharray="7 5"/>
+<rect x="10" y="496" width="800" height="22" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="20.0" y="512" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">2. Verificar sesión y rol (en cada petición protegida)</text>
+<path d="M190,555 H395" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M405,567 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M395,701 H190" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M405,747 H740" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M740,772 H405" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M395,820 H190" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M405,853 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M395,918 H190" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="133" y="782" width="650" height="145" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M133,829 H783" stroke="#64748B" stroke-dasharray="7 5"/>
+<rect x="125" y="649" width="666" height="286" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M125,710 H791" stroke="#64748B" stroke-dasharray="7 5"/>
+<rect x="80.9" y="159" width="68.3" height="15" fill="#FFFFFF"/>
+<rect x="80.8" y="173" width="68.3" height="15" fill="#FFFFFF"/>
+<rect x="233.9" y="198" width="117.2" height="15" fill="#FFFFFF"/>
+<rect x="445.0" y="223" width="100.1" height="15" fill="#FFFFFF"/>
+<rect x="456.5" y="237" width="77.0" height="15" fill="#FFFFFF"/>
+<rect x="48.0" y="268.5" width="147.8" height="14.5" fill="#FFFFFF"/>
+<rect x="426.5" y="285" width="136.9" height="15" fill="#FFFFFF"/>
+<rect x="230.9" y="310" width="123.2" height="15" fill="#FFFFFF"/>
+<rect x="219.0" y="335" width="119.6" height="15" fill="#FFFFFF"/>
+<rect x="219.0" y="350" width="93.6" height="15" fill="#FFFFFF"/>
+<rect x="22.0" y="378.5" width="158.9" height="14.5" fill="#FFFFFF"/>
+<rect x="442.4" y="394" width="105.2" height="15" fill="#FFFFFF"/>
+<rect x="211.4" y="419" width="162.3" height="15" fill="#FFFFFF"/>
+<rect x="258.7" y="433" width="67.6" height="15" fill="#FFFFFF"/>
+<rect x="61.4" y="458" width="107.3" height="15" fill="#FFFFFF"/>
+<rect x="210.7" y="522" width="163.7" height="15" fill="#FFFFFF"/>
+<rect x="211.7" y="536" width="161.5" height="15" fill="#FFFFFF"/>
+<rect x="434.0" y="561" width="154.8" height="15" fill="#FFFFFF"/>
+<rect x="434.0" y="576" width="121.1" height="15" fill="#FFFFFF"/>
+<rect x="161.0" y="651.5" width="158.2" height="14.5" fill="#FFFFFF"/>
+<rect x="209.6" y="668" width="165.9" height="15" fill="#FFFFFF"/>
+<rect x="271.7" y="682" width="41.6" height="15" fill="#FFFFFF"/>
+<rect x="135.0" y="712.5" width="85.2" height="14.5" fill="#FFFFFF"/>
+<rect x="429.6" y="728" width="285.8" height="15" fill="#FFFFFF"/>
+<rect x="505.8" y="753" width="133.3" height="15" fill="#FFFFFF"/>
+<rect x="169.0" y="784.5" width="235.3" height="14.5" fill="#FFFFFF"/>
+<rect x="232.7" y="801" width="119.6" height="15" fill="#FFFFFF"/>
+<rect x="143.0" y="831.5" width="221.4" height="14.5" fill="#FFFFFF"/>
+<rect x="434.0" y="847" width="293.8" height="15" fill="#FFFFFF"/>
+<rect x="434.0" y="862" width="204.9" height="15" fill="#FFFFFF"/>
+<rect x="215.7" y="885" width="153.6" height="15" fill="#FFFFFF"/>
+<rect x="263.4" y="899" width="58.2" height="15" fill="#FFFFFF"/>
+<text x="115.0" y="171" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">1. Correo y</text>
+<text x="115.0" y="185" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">contraseña</text>
+<path d="M171,187.5 L180,192 L171,196.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="292.5" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">2. POST /auth/login</text>
+<path d="M386,212.5 L395,217 L386,221.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="495.0" y="235" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">3. login(): validar</text>
+<text x="495.0" y="249" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">credenciales</text>
+<path d="M576,251.5 L585,256 L576,260.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<path d="M12,266 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="18.0" y="279" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="50.0" y="280" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[credenciales correctas]</text>
+<text x="495.0" y="297" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">4. access_token (JWT)</text>
+<path d="M414,299.5 L405,304 L414,308.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="292.5" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">5. 200 access_token</text>
+<path d="M199,324.5 L190,329 L199,333.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M200,354.5 L191,359 L200,363.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="221.0" y="347" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">6. Guardar token en</text>
+<text x="221.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">sessionStorage</text>
+<text x="24.0" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[credenciales incorrectas]</text>
+<text x="495.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">7. 400 / 401 / 422</text>
+<path d="M414,408.5 L405,413 L414,417.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="292.5" y="431" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">8. 401 Correo o contraseña</text>
+<text x="292.5" y="445" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">incorrectos</text>
+<path d="M199,447.5 L190,452 L199,456.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="115.0" y="470" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">9. Mostrar el error</text>
+<path d="M59,472.5 L50,477 L59,481.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="292.5" y="534" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">10. Petición a /api/v1/... con</text>
+<text x="292.5" y="548" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">Authorization: Bearer token</text>
+<path d="M386,550.5 L395,555 L386,559.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<path d="M415,580.5 L406,585 L415,589.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="436.0" y="573" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">11. decode_token(): firma,</text>
+<text x="436.0" y="588" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">vigencia y audiencia</text>
+<path d="M430,601 H769 L779,611 V641 H430 Z M769,601 v10 h10" fill="#FEF9C3" stroke="#334155"/>
+<text x="438.0" y="617" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#0F172A">La llave pública de Supabase (JWKS) se descarga una</text>
+<text x="438.0" y="632" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#0F172A">vez y queda en caché.</text>
+<path d="M125,649 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="131.0" y="662" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="163.0" y="663" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[token inválido o vencido]</text>
+<text x="292.5" y="680" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">12. 401: el frontend cierra la</text>
+<text x="292.5" y="694" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">sesión</text>
+<path d="M199,696.5 L190,701 L199,705.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="137.0" y="724" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[token válido]</text>
+<text x="572.5" y="740" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">13. Consultar si el usuario está activo y sus roles</text>
+<path d="M731,742.5 L740,747 L731,751.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="572.5" y="765" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">14. email, activo, roles</text>
+<path d="M414,767.5 L405,772 L414,776.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M133,782 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="139.0" y="795" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="171.0" y="796" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[usuario inactivo o sin el rol requerido]</text>
+<text x="292.5" y="813" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">15. 403 Sin permiso</text>
+<path d="M199,815.5 L190,820 L199,824.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="145.0" y="843" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[usuario activo con un rol permitido]</text>
+<path d="M415,866.5 L406,871 L415,875.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="436.0" y="859" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">16. get_conn() en core/deps: abre la transacción y</text>
+<text x="436.0" y="874" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">registra al usuario para la auditoría</text>
+<text x="292.5" y="897" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">17. Ejecuta la operación y</text>
+<text x="292.5" y="911" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">responde</text>
+<path d="M199,913.5 L190,918 L199,922.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="20.0" y="964" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">El administrador siempre tiene acceso. Los permisos se controlan por rol.</text>
+<text x="20.0" y="980" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Flecha continua: llamada síncrona. Flecha punteada: respuesta.</text></svg>

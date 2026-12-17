@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="963" viewBox="0 0 820 963"><rect width="100%" height="100%" fill="#FFFFFF"/><text x="410.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="410.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Secuencia: Venta (1 de 3) - Orden de Venta</text>
+<path d="M45,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<g stroke="#334155" stroke-width="1.6" fill="none"><circle cx="45" cy="66" r="8"/><path d="M45,74 V92 M33,80 H57 M45,92 l-9,12 M45,92 l9,12"/></g>
+<text x="45.0" y="119" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Usuario</text>
+<path d="M175,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="138.8" y="62" width="72.5" height="60" fill="#DBEAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="175.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Frontend</text>
+<text x="175.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">React</text>
+<path d="M355,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="308.2" y="62" width="93.6" height="60" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="355.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Ventas</text>
+<text x="355.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">router + service</text>
+<path d="M515,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="465.6" y="62" width="98.8" height="60" fill="#FFEDD5" stroke="#334155" stroke-width="1.3"/>
+<text x="515.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">events (C-05)</text>
+<text x="515.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">bus de eventos</text>
+<path d="M635,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="597.0" y="62" width="76.0" height="60" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="635.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Compras</text>
+<text x="635.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">suscriptores</text>
+<path d="M760,122 V897" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="707.2" y="62" width="105.5" height="60" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="760.0" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Base de datos</text>
+<text x="760.0" y="105" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" fill="#475569">PostgreSQL</text>
+<rect x="755" y="267" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="292" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="455" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="517" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="625" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="770" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="630" y="703" width="10" height="75" fill="#FFFFFF" stroke="#334155"/>
+<rect x="510" y="664" width="10" height="114" fill="#FFFFFF" stroke="#334155"/>
+<rect x="755" y="813" width="10" height="9" fill="#FFFFFF" stroke="#334155"/>
+<rect x="350" y="215" width="10" height="628" fill="#FFFFFF" stroke="#334155"/>
+<rect x="170" y="190" width="10" height="700" fill="#FFFFFF" stroke="#334155"/>
+<rect x="10" y="133" width="800" height="22" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="20.0" y="149" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Crear la orden (rol vendedor)</text>
+<path d="M50,192 H170" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M180,217 H350" stroke="#334155" stroke-width="1.4" fill="none"/>
+<rect x="315" y="223" width="481" height="22" fill="#FFFFFF" stroke="#334155"/><path d="M315,223 h36 v10 l-8,8 h-28 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="321.0" y="236" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">ref</text>
+<text x="565.5" y="238" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">Verificar sesión y rol (D-Secuencia-0)</text>
+<path d="M360,269 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M360,294 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M755,319 H360" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M360,331 h24 v18 h-18" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M350,411 H180" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M360,457 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M360,519 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M350,581 H180" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<path d="M360,627 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M360,666 H510" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M520,705 H630" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M640,772 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<rect x="129" y="529" width="665" height="254" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M129,590 H794" stroke="#64748B" stroke-dasharray="7 5"/>
+<rect x="122" y="467" width="678" height="324" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M360,815 H755" stroke="#334155" stroke-width="1.4" fill="none"/>
+<path d="M350,840 H180" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="115" y="359" width="691" height="490" fill="none" stroke="#64748B" stroke-width="1.3"/>
+<path d="M115,420 H806" stroke="#64748B" stroke-dasharray="7 5"/>
+<path d="M170,887 H50" stroke="#334155" stroke-width="1.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="54.9" y="159" width="110.2" height="15" fill="#FFFFFF"/>
+<rect x="74.4" y="173" width="71.2" height="15" fill="#FFFFFF"/>
+<rect x="190.1" y="198" width="149.7" height="15" fill="#FFFFFF"/>
+<rect x="436.6" y="250" width="241.7" height="15" fill="#FFFFFF"/>
+<rect x="409.9" y="275" width="295.2" height="15" fill="#FFFFFF"/>
+<rect x="504.2" y="300" width="106.6" height="15" fill="#FFFFFF"/>
+<rect x="389.0" y="325" width="326.6" height="15" fill="#FFFFFF"/>
+<rect x="151.0" y="361.5" width="167.9" height="14.5" fill="#FFFFFF"/>
+<rect x="195.1" y="378" width="139.8" height="15" fill="#FFFFFF"/>
+<rect x="237.0" y="392" width="56.0" height="15" fill="#FFFFFF"/>
+<rect x="125.0" y="422.5" width="115.8" height="14.5" fill="#FFFFFF"/>
+<rect x="378.7" y="438" width="357.5" height="15" fill="#FFFFFF"/>
+<rect x="169.3" y="469.5" width="98.4" height="14.5" fill="#FFFFFF"/>
+<rect x="367.0" y="486" width="380.9" height="15" fill="#FFFFFF"/>
+<rect x="505.3" y="500" width="104.4" height="15" fill="#FFFFFF"/>
+<rect x="165.0" y="531.5" width="156.1" height="14.5" fill="#FFFFFF"/>
+<rect x="187.1" y="548" width="155.8" height="15" fill="#FFFFFF"/>
+<rect x="218.2" y="562" width="93.6" height="15" fill="#FFFFFF"/>
+<rect x="139.0" y="592.5" width="128.3" height="14.5" fill="#FFFFFF"/>
+<rect x="382.1" y="608" width="350.8" height="15" fill="#FFFFFF"/>
+<rect x="399.4" y="633" width="71.2" height="15" fill="#FFFFFF"/>
+<rect x="387.8" y="647" width="94.3" height="15" fill="#FFFFFF"/>
+<rect x="526.8" y="672" width="96.5" height="15" fill="#FFFFFF"/>
+<rect x="553.5" y="686" width="43.0" height="15" fill="#FFFFFF"/>
+<rect x="643.1" y="711" width="108.8" height="15" fill="#FFFFFF"/>
+<rect x="671.8" y="725" width="51.4" height="15" fill="#FFFFFF"/>
+<rect x="659.4" y="739" width="76.3" height="15" fill="#FFFFFF"/>
+<rect x="679.2" y="753" width="36.5" height="15" fill="#FFFFFF"/>
+<rect x="518.3" y="796" width="78.4" height="15" fill="#FFFFFF"/>
+<rect x="187.5" y="821" width="155.0" height="15" fill="#FFFFFF"/>
+<rect x="75.1" y="854" width="69.7" height="15" fill="#FFFFFF"/>
+<rect x="81.3" y="868" width="57.5" height="15" fill="#FFFFFF"/>
+<text x="110.0" y="171" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">1. Capturar cliente</text>
+<text x="110.0" y="185" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">y productos</text>
+<path d="M161,187.5 L170,192 L161,196.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="265.0" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">2. POST /ventas/ordenes</text>
+<path d="M341,212.5 L350,217 L341,221.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="557.5" y="262" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">3. Bloquear al cliente y leer los productos</text>
+<path d="M746,264.5 L755,269 L746,273.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="557.5" y="287" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">4. credito_cliente(): límite de crédito y adeudo total</text>
+<path d="M746,289.5 L755,294 L746,298.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="557.5" y="312" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">5. límite y adeudo</text>
+<path d="M369,314.5 L360,319 L369,323.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<path d="M370,344.5 L361,349 L370,353.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="391.0" y="337" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#0F172A">6. supera_credito(): adeudo + esta venta contra el límite</text>
+<path d="M115,359 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="121.0" y="372" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="153.0" y="373" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[excede el límite de crédito]</text>
+<text x="265.0" y="390" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">7. 409 Límite de crédito</text>
+<text x="265.0" y="404" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">excedido</text>
+<path d="M189,406.5 L180,411 L189,415.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="127.0" y="434" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[crédito suficiente]</text>
+<text x="557.5" y="450" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">8. INSERT orden_venta (confirmada) con folio OV y comisión</text>
+<path d="M746,452.5 L755,457 L746,461.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<path d="M122,467 h41.321875 v10 l-8,8 h-33.321875 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="128.0" y="480" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">loop</text>
+<text x="171.3" y="481" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[cada producto]</text>
+<text x="557.5" y="498" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">9. Apartar existencia en el almacén con más disponible: UPDATE</text>
+<text x="557.5" y="512" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">stock (reservado)</text>
+<path d="M746,514.5 L755,519 L746,523.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<path d="M129,529 h30.002499999999998 v10 l-8,8 h-22.002499999999998 z" fill="#F1F5F9" stroke="#334155"/>
+<text x="135.0" y="542" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#0F172A">alt</text>
+<text x="167.0" y="543" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[sin existencia suficiente]</text>
+<text x="265.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">10. 409 Stock insuficiente;</text>
+<text x="265.0" y="574" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">se revierte todo</text>
+<path d="M189,576.5 L180,581 L189,585.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="141.0" y="604" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#475569">[existencia apartada]</text>
+<text x="557.5" y="620" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">11. INSERT detalle_ov (precio, descuento, costo y almacén)</text>
+<path d="M746,622.5 L755,627 L746,631.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="435.0" y="645" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">12. publicar</text>
+<text x="435.0" y="659" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">stock.cambiado</text>
+<path d="M501,661.5 L510,666 L501,670.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="575.0" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">13. al_cambiar_</text>
+<text x="575.0" y="698" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">stock()</text>
+<path d="M621,700.5 L630,705 L621,709.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="697.5" y="723" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">14. Si quedó bajo:</text>
+<text x="697.5" y="737" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">INSERT</text>
+<text x="697.5" y="751" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">requisicion y</text>
+<text x="697.5" y="765" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">alerta</text>
+<path d="M746,767.5 L755,772 L746,776.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="557.5" y="808" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">15. COMMIT</text>
+<path d="M746,810.5 L755,815 L746,819.5 Z" fill="#334155" stroke="#334155" stroke-width="1.4"/>
+<text x="265.0" y="833" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">16. 201 Orden confirmada</text>
+<path d="M189,835.5 L180,840 L189,844.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="110.0" y="866" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">17. Mostrar</text>
+<text x="110.0" y="880" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#0F172A">resultado</text>
+<path d="M59,882.5 L50,887 L59,891.5" fill="none" stroke="#334155" stroke-width="1.4"/>
+<text x="20.0" y="915" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">La orden también puede nacer de una cotización vigente: POST /ventas/cotizaciones/{id}/convertir usa este mismo proceso.</text>
+<text x="20.0" y="931" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Todo lo que ocurre antes del COMMIT es una sola transacción: si algo falla, se revierte completo.</text>
+<text x="20.0" y="947" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" fill="#475569">Flecha continua: llamada síncrona. Flecha punteada: respuesta.</text></svg>

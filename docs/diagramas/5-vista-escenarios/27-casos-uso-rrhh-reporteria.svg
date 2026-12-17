@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="702" viewBox="0 0 780 702"><rect width="100%" height="100%" fill="#FFFFFF"/><rect x="400" y="62" width="255" height="108" rx="4" fill="#FFFFFF" stroke="#334155" stroke-width="1.3" stroke-dasharray="3 3"/>
+<text x="412.0" y="81" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Contabilidad</text>
+<rect x="125" y="196" width="530" height="170" rx="4" fill="#FFF1F2" stroke="#334155" stroke-width="1.3"/>
+<text x="137.0" y="215" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Recursos Humanos</text>
+<rect x="125" y="384" width="530" height="190" rx="4" fill="#FFFBEB" stroke="#334155" stroke-width="1.3"/>
+<text x="137.0" y="403" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Reportería</text>
+<path d="M540.0,253.0 L540.0,159.0" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4" fill="none"/><path d="M545.0,169.0 L540.0,159.0 L535.0,169.0" stroke="#334155" stroke-width="1.7" fill="none"/>
+<path d="M79,238 L166.4,266.2" stroke="#BE185D" stroke-width="1.7" fill="none"/>
+<path d="M79,368 L180.2,319.0" stroke="#1D4ED8" stroke-width="1.7" fill="none"/>
+<path d="M79,368 L195.9,455.1" stroke="#1D4ED8" stroke-width="1.7" fill="none"/>
+<path d="M79,498 L145.2,493.9" stroke="#0E7490" stroke-width="1.7" fill="none"/>
+<path d="M701,233 L610.7,265.0" stroke="#BE185D" stroke-width="1.7" fill="none"/>
+<path d="M701,233 L562.7,452.0" stroke="#BE185D" stroke-width="1.7" fill="none"/>
+<path d="M701,333 L618.9,311.1" stroke="#1D4ED8" stroke-width="1.7" fill="none"/>
+<path d="M701,333 L575.7,453.7" stroke="#1D4ED8" stroke-width="1.7" fill="none"/>
+<path d="M701,433 L578.2,323.9" stroke="#0E7490" stroke-width="1.7" fill="none"/>
+<path d="M701,433 L611.8,463.5" stroke="#0E7490" stroke-width="1.7" fill="none"/>
+<path d="M701,533 L617.7,509.7" stroke="#15803D" stroke-width="1.7" fill="none"/>
+<ellipse cx="540" cy="126" rx="100.0" ry="33.0" fill="#F1F5F9" stroke="#334155" stroke-width="1.5"/>
+<text x="540.0" y="115.5" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-13</text>
+<text x="540.0" y="131.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Asientos automáticos y</text>
+<text x="540.0" y="146.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">mayor</text>
+<ellipse cx="240" cy="290" rx="96.0" ry="37.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="240.0" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-15</text>
+<text x="240.0" y="302.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Vacaciones y asistencia</text>
+<ellipse cx="540" cy="290" rx="96.0" ry="37.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="540.0" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-16</text>
+<text x="540.0" y="302.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Nómina mensual</text>
+<ellipse cx="240" cy="488" rx="96.0" ry="37.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="240.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-25</text>
+<text x="240.0" y="500.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Tablero de indicadores</text>
+<ellipse cx="540" cy="488" rx="96.0" ry="37.0" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<text x="540.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#0F172A">CU-24</text>
+<text x="540.0" y="500.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#0F172A">Exportación de reportes</text>
+<rect x="511.3" y="186.72" width="57.4" height="16" fill="#FFFFFF"/>
+<text x="540.0" y="198.72" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#0F172A">«include»</text>
+<g fill="#FFFFFF" stroke="#BE185D" stroke-width="2"><circle cx="60" cy="221" r="7.5"/><path d="M60,229 V247 M47,236 H73 M60,247 L50,261 M60,247 L70,261" fill="none"/></g>
+<text x="60.0" y="276" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#BE185D">RRHH</text>
+<g fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"><circle cx="60" cy="351" r="7.5"/><path d="M60,359 V377 M47,366 H73 M60,377 L50,391 M60,377 L70,391" fill="none"/></g>
+<text x="60.0" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1D4ED8">Gerente</text>
+<g fill="#FFFFFF" stroke="#0E7490" stroke-width="2"><circle cx="60" cy="481" r="7.5"/><path d="M60,489 V507 M47,496 H73 M60,507 L50,521 M60,507 L70,521" fill="none"/></g>
+<text x="60.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0E7490">Contador</text>
+<g fill="#FFFFFF" stroke="#BE185D" stroke-width="2"><circle cx="720" cy="216" r="7.5"/><path d="M720,224 V242 M707,231 H733 M720,242 L710,256 M720,242 L730,256" fill="none"/></g>
+<text x="720.0" y="271" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#BE185D">RRHH</text>
+<g fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"><circle cx="720" cy="316" r="7.5"/><path d="M720,324 V342 M707,331 H733 M720,342 L710,356 M720,342 L730,356" fill="none"/></g>
+<text x="720.0" y="371" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#1D4ED8">Gerente</text>
+<g fill="#FFFFFF" stroke="#0E7490" stroke-width="2"><circle cx="720" cy="416" r="7.5"/><path d="M720,424 V442 M707,431 H733 M720,442 L710,456 M720,442 L730,456" fill="none"/></g>
+<text x="720.0" y="471" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0E7490">Contador</text>
+<g fill="#FFFFFF" stroke="#15803D" stroke-width="2"><circle cx="720" cy="516" r="7.5"/><path d="M720,524 V542 M707,531 H733 M720,542 L710,556 M720,542 L730,556" fill="none"/></g>
+<text x="720.0" y="571" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#15803D">Almacenista</text>
+<text x="390.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="390.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Casos de Uso: Recursos Humanos y Reportería</text>
+<text x="20.0" y="607" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">«include»: siempre se ejecuta. Al generar la nómina se crea su asiento contable.</text>
+<text x="20.0" y="624" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">CU-15: RRHH registra la asistencia y las solicitudes; RRHH y el gerente aprueban las vacaciones.</text>
+<text x="20.0" y="641" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">CU-16: solo RRHH genera la nómina; el gerente y el contador la consultan.</text>
+<text x="20.0" y="658" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">CU-24: el almacenista exporta solo la rotación de inventario y RRHH solo la nómina.</text>
+<text x="20.0" y="675" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Todos los casos de uso requieren haber iniciado sesión (CU-00). El Administrador puede ejecutar todos los casos de uso.</text>
+<text x="20.0" y="692" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Un mismo actor puede aparecer dos veces para evitar cruces de líneas.</text></svg>

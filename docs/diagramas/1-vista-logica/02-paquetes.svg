@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1121" viewBox="0 0 780 1121"><rect width="100%" height="100%" fill="#FFFFFF"/><path d="M20,96 V72 H199.5334375 V96" fill="#EFF6FF" stroke="#334155" stroke-width="1.3"/><rect x="20" y="96" width="740" height="236" fill="#EFF6FF" stroke="#334155" stroke-width="1.3"/>
+<text x="32.0" y="89" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Frontend (frontend/src)</text>
+<path d="M36,168 V157 H76 V168" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="36" y="168" width="190" height="100" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="131.0" y="193.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">pages</text>
+<text x="131.0" y="209.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Login, Dashboard, Catálogos,</text>
+<text x="131.0" y="224.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Inventario, Compras, Ventas,</text>
+<text x="131.0" y="239.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Contabilidad, RRHH,</text>
+<text x="131.0" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Reportes y Seguridad</text>
+<path d="M300,140 V129 H340 V140" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="300" y="140" width="190" height="62" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="395.0" y="161.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">components</text>
+<text x="395.0" y="177.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">tablas, formularios,</text>
+<text x="395.0" y="192.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">ResourcePage, RoleGate</text>
+<path d="M300,256 V245 H340 V256" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="300" y="256" width="190" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="395.0" y="278.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">hooks</text>
+<text x="395.0" y="294.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">carga de datos</text>
+<path d="M590,180 V169 H630 V180" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="590" y="180" width="150" height="72" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="665.0" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">lib</text>
+<text x="665.0" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">cliente API, sesión,</text>
+<text x="665.0" y="237.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">permisos, formatos</text>
+<path d="M20,400 V376 H201.136875 V400" fill="#F0FDF4" stroke="#334155" stroke-width="1.3"/><rect x="20" y="400" width="740" height="470" fill="#F0FDF4" stroke="#334155" stroke-width="1.3"/>
+<text x="32.0" y="393" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Backend (backend/app)</text>
+<path d="M250,428 V417 H290 V428" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="250" y="428" width="280" height="62" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="390.0" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">main</text>
+<text x="390.0" y="465.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">arranca la API, une los routers,</text>
+<text x="390.0" y="480.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">registra los suscriptores</text>
+<path d="M36,580 V556 H117.561875 V580" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/><rect x="36" y="580" width="392" height="160" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="48.0" y="573" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">modules</text>
+<path d="M43,608 V597 H83 V608" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="43" y="608" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="88.0" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">maestra</text>
+<path d="M139,608 V597 H179 V608" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="139" y="608" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="184.0" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">compras</text>
+<path d="M235,608 V597 H275 V608" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="235" y="608" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="280.0" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">inventario</text>
+<path d="M331,608 V597 H371 V608" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="331" y="608" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="376.0" y="634.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">ventas</text>
+<path d="M43,678 V667 H83 V678" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="43" y="678" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="88.0" y="704.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">contabilidad</text>
+<path d="M139,678 V667 H179 V678" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="139" y="678" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="184.0" y="704.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">rrhh</text>
+<path d="M235,678 V667 H275 V678" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="235" y="678" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="280.0" y="704.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">reportes</text>
+<path d="M331,678 V667 H371 V678" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="331" y="678" width="90" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="376.0" y="704.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">seguridad</text>
+<path d="M480,580 V556 H587.22125 V580" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/><rect x="480" y="580" width="264" height="160" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="492.0" y="573" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">components</text>
+<path d="M490,604 V593 H530 V604" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="490" y="604" width="116" height="48" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="548.0" y="625.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">crud</text>
+<text x="548.0" y="641.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">C-07 y C-02</text>
+<path d="M616,604 V593 H656 V604" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="616" y="604" width="116" height="48" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="674.0" y="625.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">events</text>
+<text x="674.0" y="641.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">C-05</text>
+<path d="M490,676 V665 H530 V676" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="490" y="676" width="116" height="48" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="548.0" y="697.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">reporting</text>
+<text x="548.0" y="713.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">C-03</text>
+<path d="M616,676 V665 H656 V676" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="616" y="676" width="116" height="48" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="674.0" y="697.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">auth</text>
+<text x="674.0" y="713.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">C-01</text>
+<path d="M280,790 V779 H320 V790" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/><rect x="280" y="790" width="260" height="64" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="410.0" y="812.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">core</text>
+<text x="410.0" y="828.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">config, conexión, deps, errores,</text>
+<text x="410.0" y="843.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">schemas, folios, fechas, dinero</text>
+<path d="M280,928 V984 A130,12 0 0 0 540,984 V928" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/><ellipse cx="410" cy="928" rx="130" ry="12" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="410.0" y="962" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Base de datos (database)</text>
+<text x="410.0" y="979" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">42 tablas, 6 vistas, triggers</text>
+<path d="M600,1010 V999 H640 V1010" fill="#F3E8FF" stroke="#334155" stroke-width="1.3"/><rect x="600" y="1010" width="160" height="46" fill="#F3E8FF" stroke="#334155" stroke-width="1.3"/>
+<text x="680.0" y="1030.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Supabase Auth</text>
+<text x="680.0" y="1046.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">servicio externo</text>
+<path d="M226,185 L300,185" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M291.0,180.5 L300,185 L291.0,189.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M226,245 L260,245 L260,281 L300,281" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M291.0,276.5 L300,281 L291.0,285.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M130,168 L130,113 L665,113 L665,180" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M660.5,171.0 L665,180 L669.5,171.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M355,202 L355,256" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M350.5,247.0 L355,256 L359.5,247.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M430,256 L430,202" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M434.5,211.0 L430,202 L425.5,211.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M490,192 L590,192" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M581.0,187.5 L590,192 L581.0,196.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M490,281 L540,281 L540,236 L590,236" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M581.0,231.5 L590,236 L581.0,240.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M665,252 L665,456 L530,456" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M539.0,460.5 L530,456 L539.0,451.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M250,458 L200,458 L200,580" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M195.5,571.0 L200,580 L204.5,571.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M490,490 L490,525 L650,525 L650,580" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M645.5,571.0 L650,580 L654.5,571.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M453,490 L453,790" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M448.5,781.0 L453,790 L457.5,781.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M428,664 L480,664" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M471.0,659.5 L480,664 L471.0,668.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M345,740 L345,790" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M340.5,781.0 L345,790 L349.5,781.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M515,740 L515,790" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M510.5,781.0 L515,790 L519.5,781.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M540,826 L680,826 L680,724" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M684.5,733.0 L680,724 L675.5,733.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M410,854 L410,916" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M405.5,907.0 L410,916 L414.5,907.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M90,740 L90,958 L280,958" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M271.0,953.5 L280,958 L271.0,962.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M710,740 L710,958 L540,958" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M549.0,962.5 L540,958 L549.0,953.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M732,700 L752,700 L752,1010" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M747.5,1001.0 L752,1010 L756.5,1001.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="438.0" y="232" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#475569">avisos en pantalla</text>
+<text x="655.0" y="364" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#0F172A">API REST (HTTP/JSON)</text>
+<text x="612.0" y="844" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#475569">deps.py usa auth</text>
+<text x="390.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="390.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Vista Lógica: Paquetes por Capas</text>
+<text x="20.0" y="1077" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Flecha punteada: dependencia (el origen usa al destino).</text>
+<text x="20.0" y="1094" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">C-04 Auditoría: triggers de la base, core/deps.py y módulo seguridad (sin carpeta propia).</text>
+<text x="20.0" y="1111" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">C-06 Validación: core/schemas.py, y schemas y reglas de cada módulo (sin carpeta propia).</text></svg>

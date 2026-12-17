@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1061" viewBox="0 0 780 1061"><rect width="100%" height="100%" fill="#FFFFFF"/><rect x="20" y="60" width="740" height="318" fill="#EFF6FF" stroke="#334155" stroke-width="1.3"/>
+<text x="30.0" y="77" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Frontend: aplicación web en React (navegador)</text>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="743" y="65" width="12" height="14"/><rect x="740" y="68" width="7" height="3"/><rect x="740" y="73" width="7" height="3"/></g>
+<rect x="60" y="88" width="490" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="533" y="93" width="12" height="14"/><rect x="530" y="96" width="7" height="3"/><rect x="530" y="101" width="7" height="3"/></g>
+<text x="305.0" y="103.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Páginas</text>
+<text x="305.0" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Login, Tablero, Catálogos, Inventario, Compras, Ventas,</text>
+<text x="305.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">Contabilidad, RRHH, Reportes y Seguridad</text>
+<rect x="205" y="164" width="220" height="62" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="408" y="169" width="12" height="14"/><rect x="405" y="172" width="7" height="3"/><rect x="405" y="177" width="7" height="3"/></g>
+<text x="315.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Componentes de interfaz</text>
+<text x="315.0" y="201.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">ResourcePage, DataTable, FormModal,</text>
+<text x="315.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">LinesEditor, RoleGate, Layout</text>
+<rect x="60" y="262" width="165" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="208" y="267" width="12" height="14"/><rect x="205" y="270" width="7" height="3"/><rect x="205" y="275" width="7" height="3"/></g>
+<text x="133.5" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Sesión y permisos</text>
+<text x="142.5" y="300.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">AuthProvider, canAccess</text>
+<rect x="390" y="262" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="533" y="267" width="12" height="14"/><rect x="530" y="270" width="7" height="3"/><rect x="530" y="275" width="7" height="3"/></g>
+<text x="470.0" y="284.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Hooks de datos</text>
+<text x="470.0" y="300.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">useFetch, usePaged</text>
+<rect x="610" y="88" width="135" height="224" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="728" y="93" width="12" height="14"/><rect x="725" y="96" width="7" height="3"/><rect x="725" y="101" width="7" height="3"/></g>
+<text x="677.5" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Utilidades</text>
+<text x="677.5" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">lib/form:</text>
+<text x="677.5" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">campos y validación</text>
+<text x="677.5" y="206.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">de formularios</text>
+<text x="677.5" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155"></text>
+<text x="677.5" y="236.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">lib/format:</text>
+<text x="677.5" y="251.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">dinero y fechas</text>
+<rect x="60" y="336" width="685" height="32" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="728" y="341" width="12" height="14"/><rect x="725" y="344" width="7" height="3"/><rect x="725" y="349" width="7" height="3"/></g>
+<text x="402.5" y="357.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Cliente de la API (lib/api)</text>
+<rect x="20" y="420" width="740" height="412" fill="#F0FDF4" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="743" y="425" width="12" height="14"/><rect x="740" y="428" width="7" height="3"/><rect x="740" y="433" width="7" height="3"/></g>
+<text x="726.0" y="437" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="end" fill="#0F172A">Backend: API en FastAPI</text>
+<rect x="60" y="444" width="620" height="44" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="663" y="449" width="12" height="14"/><rect x="660" y="452" width="7" height="3"/><rect x="660" y="457" width="7" height="3"/></g>
+<text x="370.0" y="463.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">main</text>
+<text x="370.0" y="479.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">une los routers, registra los suscriptores, CORS, errores, /health y /docs</text>
+<rect x="60" y="518" width="620" height="124" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="70.0" y="535" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Módulos de negocio (router, service, schemas y reglas)</text>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="663" y="523" width="12" height="14"/><rect x="660" y="526" width="7" height="3"/><rect x="660" y="531" width="7" height="3"/></g>
+<rect x="70" y="546" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="197" y="551" width="12" height="14"/><rect x="194" y="554" width="7" height="3"/><rect x="194" y="559" width="7" height="3"/></g>
+<text x="142.0" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">maestra</text>
+<text x="142.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">catálogos</text>
+<rect x="222" y="546" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="349" y="551" width="12" height="14"/><rect x="346" y="554" width="7" height="3"/><rect x="346" y="559" width="7" height="3"/></g>
+<text x="294.0" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">compras</text>
+<text x="294.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">órdenes y recepción</text>
+<rect x="374" y="546" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="501" y="551" width="12" height="14"/><rect x="498" y="554" width="7" height="3"/><rect x="498" y="559" width="7" height="3"/></g>
+<text x="446.0" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">inventario</text>
+<text x="446.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">stock y conteos</text>
+<rect x="526" y="546" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="653" y="551" width="12" height="14"/><rect x="650" y="554" width="7" height="3"/><rect x="650" y="559" width="7" height="3"/></g>
+<text x="598.0" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">ventas</text>
+<text x="598.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">pedidos y facturas</text>
+<rect x="70" y="593" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="197" y="598" width="12" height="14"/><rect x="194" y="601" width="7" height="3"/><rect x="194" y="606" width="7" height="3"/></g>
+<text x="142.0" y="611.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">contabilidad</text>
+<text x="142.0" y="627.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">asientos y estados</text>
+<rect x="222" y="593" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="349" y="598" width="12" height="14"/><rect x="346" y="601" width="7" height="3"/><rect x="346" y="606" width="7" height="3"/></g>
+<text x="294.0" y="611.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">rrhh</text>
+<text x="294.0" y="627.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">nómina y asistencia</text>
+<rect x="374" y="593" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="501" y="598" width="12" height="14"/><rect x="498" y="601" width="7" height="3"/><rect x="498" y="606" width="7" height="3"/></g>
+<text x="446.0" y="611.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">reportes</text>
+<text x="446.0" y="627.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">tablero y análisis</text>
+<rect x="526" y="593" width="144" height="41" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="653" y="598" width="12" height="14"/><rect x="650" y="601" width="7" height="3"/><rect x="650" y="606" width="7" height="3"/></g>
+<text x="598.0" y="611.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">seguridad</text>
+<text x="598.0" y="627.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">usuarios y roles</text>
+<rect x="60" y="672" width="620" height="78" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="70.0" y="689" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Componentes reutilizables</text>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="663" y="677" width="12" height="14"/><rect x="660" y="680" width="7" height="3"/><rect x="660" y="685" width="7" height="3"/></g>
+<rect x="70" y="699" width="144" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="197" y="704" width="12" height="14"/><rect x="194" y="707" width="7" height="3"/><rect x="194" y="712" width="7" height="3"/></g>
+<text x="142.0" y="717.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">crud</text>
+<text x="142.0" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">C-07 y C-02</text>
+<rect x="222" y="699" width="144" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="349" y="704" width="12" height="14"/><rect x="346" y="707" width="7" height="3"/><rect x="346" y="712" width="7" height="3"/></g>
+<text x="294.0" y="717.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">events</text>
+<text x="294.0" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">C-05</text>
+<rect x="374" y="699" width="144" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="501" y="704" width="12" height="14"/><rect x="498" y="707" width="7" height="3"/><rect x="498" y="712" width="7" height="3"/></g>
+<text x="446.0" y="717.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">reporting</text>
+<text x="446.0" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">C-03</text>
+<rect x="526" y="699" width="144" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="653" y="704" width="12" height="14"/><rect x="650" y="707" width="7" height="3"/><rect x="650" y="712" width="7" height="3"/></g>
+<text x="598.0" y="717.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">auth</text>
+<text x="598.0" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#334155">C-01</text>
+<rect x="60" y="780" width="620" height="42" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="663" y="785" width="12" height="14"/><rect x="660" y="788" width="7" height="3"/><rect x="660" y="793" width="7" height="3"/></g>
+<text x="370.0" y="798.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">core</text>
+<text x="370.0" y="814.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">config, conexión (pool y transacción), errores, schemas, folios, fechas y dinero</text>
+<rect x="20" y="884" width="530" height="112" fill="#FEF3C7" stroke="#334155" stroke-width="1.3"/>
+<text x="30.0" y="901" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="start" fill="#0F172A">Base de datos PostgreSQL (en Supabase)</text>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="533" y="889" width="12" height="14"/><rect x="530" y="892" width="7" height="3"/><rect x="530" y="897" width="7" height="3"/></g>
+<rect x="32" y="912" width="120" height="72" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="135" y="917" width="12" height="14"/><rect x="132" y="920" width="7" height="3"/><rect x="132" y="925" width="7" height="3"/></g>
+<text x="92.0" y="938.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Tablas</text>
+<text x="92.0" y="954.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">42 tablas con</text>
+<text x="92.0" y="969.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">RLS activado</text>
+<rect x="164" y="912" width="110" height="72" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="257" y="917" width="12" height="14"/><rect x="254" y="920" width="7" height="3"/><rect x="254" y="925" width="7" height="3"/></g>
+<text x="219.0" y="938.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Vistas</text>
+<text x="219.0" y="954.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">6 vistas de</text>
+<text x="219.0" y="969.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">consulta</text>
+<rect x="286" y="912" width="252" height="72" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="521" y="917" width="12" height="14"/><rect x="518" y="920" width="7" height="3"/><rect x="518" y="925" width="7" height="3"/></g>
+<text x="412.0" y="938.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#0F172A">Triggers</text>
+<text x="412.0" y="954.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">auditoría, stock, periodo cerrado</text>
+<text x="412.0" y="969.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">y cuadre de asientos</text>
+<rect x="590" y="884" width="170" height="112" fill="#F3E8FF" stroke="#334155" stroke-width="1.3"/>
+<g fill="#fff" stroke="#334155" stroke-width="1.1"><rect x="743" y="889" width="12" height="14"/><rect x="740" y="892" width="7" height="3"/><rect x="740" y="897" width="7" height="3"/></g>
+<text x="675.0" y="930.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Supabase Auth</text>
+<text x="675.0" y="946.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">servicio externo</text>
+<text x="675.0" y="961.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">cuentas y tokens JWT</text>
+<path d="M130,138 L130,262" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M125.5,253.0 L130,262 L134.5,253.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M315,138 L315,164" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M310.5,155.0 L315,164 L319.5,155.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M500,138 L500,262" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M495.5,253.0 L500,262 L504.5,253.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M550,113 L610,113" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M601.0,108.5 L610,113 L601.0,117.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M425,195 L610,195" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M601.0,190.5 L610,195 L601.0,199.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M550,287 L610,287" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M601.0,282.5 L610,287 L601.0,291.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M215,226 L215,262" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M210.5,253.0 L215,262 L219.5,253.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M400,226 L400,262" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M395.5,253.0 L400,262 L404.5,253.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M414,262 L414,226" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M418.5,235.0 L414,226 L409.5,235.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M307,226 L307,336" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M302.5,327.0 L307,336 L311.5,327.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M142,312 L142,336" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M137.5,327.0 L142,336 L146.5,327.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M470,312 L470,336" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M465.5,327.0 L470,336 L474.5,327.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M60,113 L40,113 L40,352 L60,352" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M51.0,347.5 L60,352 L51.0,356.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M250,368 V386 M239,399 A11,11 0 0 1 261,399 M250,405 V444" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="250" cy="399" r="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+<path d="M370,488 L370,518" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M365.5,509.0 L370,518 L374.5,509.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M370,642 L370,672" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M365.5,663.0 L370,672 L374.5,663.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M250,750 L250,780" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M245.5,771.0 L250,780 L254.5,771.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M560,780 L560,741" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M564.5,750.0 L560,741 L555.5,750.0" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M60,580 L40,580 L40,800 L60,800" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M51.0,795.5 L60,800 L51.0,804.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M680,474 L690,474 L690,690 L680,690" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M689.0,694.5 L680,690 L689.0,685.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M680,458 L705,458 L705,800 L680,800" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M689.0,804.5 L680,800 L689.0,795.5" fill="none" stroke="#334155" stroke-width="1.7"/>
+<path d="M250,822 V842.0 M239,855.0 A11,11 0 0 1 261,855.0 M250,861.0 V884" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="250" cy="855.0" r="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+<path d="M670,728 H725 V843 M714,856 A11,11 0 0 1 736,856 M725,862 V884" fill="none" stroke="#334155" stroke-width="1.6"/><circle cx="725" cy="856" r="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.6"/>
+<text x="270.0" y="397" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#0F172A">API REST (HTTP/JSON)</text>
+<text x="270.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#475569">/auth/login y /api/v1, con token JWT (Bearer)</text>
+<text x="566.0" y="770" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#475569">deps.py usa auth</text>
+<text x="270.0" y="853.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="start" fill="#0F172A">SQL (psycopg)</text>
+<text x="270.0" y="868.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="start" fill="#475569">DATABASE_URL</text>
+<text x="704.0" y="850" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="end" fill="#0F172A">Auth REST (HTTPS)</text>
+<text x="704.0" y="865" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="end" fill="#475569">/auth/v1</text>
+<text x="390.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="390.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Diagrama de Componentes del Sistema</text>
+<text x="20.0" y="1017" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Flecha punteada: usa a. Círculo: interfaz que ofrece un componente. Semicírculo: quien la necesita.</text>
+<text x="20.0" y="1034" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Los módulos y crud ejecutan su SQL con la conexión que les entrega core (get_conn).</text>
+<text x="20.0" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">El detalle de qué módulo usa cada componente está en la matriz de componentes reutilizables.</text></svg>

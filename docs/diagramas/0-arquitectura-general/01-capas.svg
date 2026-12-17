@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="788" viewBox="0 0 780 788"><rect width="100%" height="100%" fill="#FFFFFF"/><rect x="20" y="66" width="540" height="122" rx="5" fill="#EFF6FF" stroke="#334155" stroke-width="1.4"/>
+<text x="36.0" y="90" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#0F172A">1. Presentación</text>
+<text x="36.0" y="108" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">React + TypeScript, en el navegador</text>
+<rect x="36" y="122" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="116.0" y="144.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Páginas</text>
+<text x="116.0" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">una por módulo</text>
+<rect x="210" y="122" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="290.0" y="144.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Componentes</text>
+<text x="290.0" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">tablas y formularios</text>
+<rect x="384" y="122" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="464.0" y="144.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Sesión y cliente</text>
+<text x="464.0" y="160.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">token JWT y API</text>
+<rect x="20" y="250" width="540" height="122" rx="5" fill="#E0E7FF" stroke="#334155" stroke-width="1.4"/>
+<text x="36.0" y="274" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#0F172A">2. API REST</text>
+<text x="36.0" y="292" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">FastAPI: recibe, valida y autoriza cada petición</text>
+<rect x="36" y="306" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="116.0" y="328.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">router.py</text>
+<text x="116.0" y="344.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">rutas y código HTTP</text>
+<rect x="210" y="306" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="290.0" y="328.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">schemas.py</text>
+<text x="290.0" y="344.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">tipos con Pydantic</text>
+<rect x="384" y="306" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="464.0" y="328.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">require_roles</text>
+<text x="464.0" y="344.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">token y rol</text>
+<rect x="20" y="434" width="540" height="122" rx="5" fill="#DCFCE7" stroke="#334155" stroke-width="1.4"/>
+<text x="36.0" y="458" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#0F172A">3. Lógica de negocio</text>
+<text x="36.0" y="476" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Python: aplica las reglas de TechSupply</text>
+<rect x="36" y="490" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="116.0" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">service.py</text>
+<text x="116.0" y="528.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">transacciones</text>
+<rect x="210" y="490" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="290.0" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">reglas.py</text>
+<text x="290.0" y="528.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">funciones puras</text>
+<rect x="384" y="490" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="464.0" y="512.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">suscriptores.py</text>
+<text x="464.0" y="528.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">reacción a eventos</text>
+<rect x="20" y="618" width="540" height="122" rx="5" fill="#FEF3C7" stroke="#334155" stroke-width="1.4"/>
+<text x="36.0" y="642" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="start" fill="#0F172A">4. Persistencia</text>
+<text x="36.0" y="660" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">PostgreSQL en Supabase</text>
+<rect x="36" y="674" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="116.0" y="696.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">42 tablas</text>
+<text x="116.0" y="712.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">claves, CHECK, UNIQUE</text>
+<rect x="210" y="674" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="290.0" y="696.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">6 vistas</text>
+<text x="290.0" y="712.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">saldos calculados</text>
+<rect x="384" y="674" width="160" height="50" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<text x="464.0" y="696.5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" fill="#0F172A">Triggers</text>
+<text x="464.0" y="712.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#334155">auditoría y cuadre</text>
+<rect x="600" y="250" width="160" height="306" rx="5" fill="#F3E8FF" stroke="#334155" stroke-width="1.4"/>
+<text x="680.0" y="274" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F172A">Componentes</text>
+<text x="680.0" y="291" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F172A">reutilizables</text>
+<text x="612.0" y="322" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-01 Autenticación</text>
+<text x="612.0" y="355" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-02 Búsqueda</text>
+<text x="612.0" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-03 Reportería</text>
+<text x="612.0" y="421" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-04 Auditoría</text>
+<text x="612.0" y="454" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-05 Notificaciones</text>
+<text x="612.0" y="487" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-06 Validación</text>
+<text x="612.0" y="520" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#0F172A">C-07 CRUD</text>
+<path d="M290,188 L290,250" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="none"/>
+<path d="M285.5,241.0 L290,250 L294.5,241.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M290,372 L290,434" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="none"/>
+<path d="M285.5,425.0 L290,434 L294.5,425.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M290,556 L290,618" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="none"/>
+<path d="M285.5,609.0 L290,618 L294.5,609.0" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M560,311 L600,311" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M591.0,306.5 L600,311 L591.0,315.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M560,495 L600,495" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M591.0,490.5 L600,495 L591.0,499.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<path d="M680,556 L680,679 L560,679" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M569.0,683.5 L560,679 L569.0,674.5" fill="none" stroke="#334155" stroke-width="1.8"/>
+<text x="302.0" y="224" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">HTTP/JSON con token JWT</text>
+<text x="302.0" y="408" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">llamadas a funciones de Python</text>
+<text x="302.0" y="592" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">SQL parametrizado (psycopg)</text>
+<text x="390.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="390.0" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F172A">Arquitectura en Capas</text>
+<text x="20.0" y="761" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Flecha continua: cada capa solo llama a la inferior. Flecha punteada: usa los componentes reutilizables.</text>
+<text x="20.0" y="778" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" text-anchor="start" fill="#475569">Los catálogos no pasan por la capa 3: la API los atiende con C-07, que ejecuta el SQL directamente.</text></svg>

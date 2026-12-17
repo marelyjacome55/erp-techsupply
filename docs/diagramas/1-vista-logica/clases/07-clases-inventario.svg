@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="1060" viewBox="0 0 710 1060"><rect width="100%" height="100%" fill="#FFFFFF"/><path d="M157.5,432 L157.5,492" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="164.5" y="484" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..1</text>
+<text x="164.5" y="449" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M512.5,432 L512.5,492" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="519.5" y="484" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="519.5" y="449" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M157.5,632 L157.5,572" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="164.5" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="164.5" y="624" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M157.5,744 L157.5,884" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="164.5" y="876" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="164.5" y="761" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M512.5,632 L512.5,572" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="519.5" y="589" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="519.5" y="624" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M512.5,826 L512.5,884" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="519.5" y="876" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="519.5" y="843" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M512.5,320 L512.5,256" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polygon points="512.5,256 506.5,265 512.5,274 518.5,265" fill="#334155"/>
+<text x="519.5" y="289" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="519.5" y="312" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1..*</text>
+<path d="M650,150 L688,150 L688,911.0 L650,911.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="657" y="904.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="657" y="143" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<rect x="375" y="80" width="275" height="176" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="375" y="80" width="275" height="30" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="512.5" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Conteo</text>
+<text x="385" y="128" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="385" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: date</text>
+<text x="385" y="164" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+estado: str</text>
+<text x="399" y="182" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{abierto | aplicado}</text>
+<path d="M375,192 H650" stroke="#334155"/>
+<text x="385" y="210" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+crear_conteo()</text>
+<text x="385" y="228" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+detalle_conteo()</text>
+<text x="385" y="246" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+aplicar_conteo()</text>
+<rect x="375" y="320" width="275" height="112" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="375" y="320" width="275" height="30" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="512.5" y="340" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleConteo</text>
+<text x="385" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="385" y="386" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+stock_teorico: int</text>
+<text x="385" y="404" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+stock_fisico: int</text>
+<text x="385" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">/diferencia: int</text>
+<rect x="20" y="238" width="275" height="194" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="238" width="275" height="30" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="157.5" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Alerta</text>
+<text x="30" y="286" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="30" y="304" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+tipo: str</text>
+<text x="44" y="322" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{stock_bajo | obsoleto | credito | </text>
+<text x="44" y="340" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">orden}</text>
+<text x="30" y="358" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+mensaje: str</text>
+<text x="30" y="376" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+atendida: bool</text>
+<text x="30" y="394" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: datetime</text>
+<path d="M20,404 H295" stroke="#334155"/>
+<text x="30" y="422" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+atender_alerta()</text>
+<rect x="20" y="492" width="630" height="80" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
+<text x="335.0" y="513" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Producto</text>
+<text x="335.0" y="532" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#64748B">(de Gestión Maestra)</text>
+<path d="M20,542 H650" stroke="#334155"/>
+<text x="335.0" y="560" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#0F172A">+analisis_abc_rotacion()</text>
+<rect x="20" y="632" width="275" height="112" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="632" width="275" height="30" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="157.5" y="652" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Stock</text>
+<text x="30" y="680" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="30" y="698" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad: int</text>
+<text x="30" y="716" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+reservado: int</text>
+<text x="30" y="734" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+ubicacion: str [0..1]</text>
+<rect x="375" y="632" width="275" height="194" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="375" y="632" width="275" height="30" fill="#CFFAFE" stroke="#334155" stroke-width="1.3"/>
+<text x="512.5" y="652" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Movimiento</text>
+<text x="385" y="680" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="385" y="698" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+tipo: str</text>
+<text x="399" y="716" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{entrada | salida | ajuste_entrada | </text>
+<text x="399" y="734" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">ajuste_salida}</text>
+<text x="385" y="752" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad: int</text>
+<text x="385" y="770" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: datetime</text>
+<text x="385" y="788" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+referencia: str [0..1]</text>
+<path d="M375,798 H650" stroke="#334155"/>
+<text x="385" y="816" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+registrar_movimiento()</text>
+<rect x="20" y="884" width="630" height="54" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
+<text x="335.0" y="905" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Almacen</text>
+<text x="335.0" y="924" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#64748B">(de Gestión Maestra)</text>
+<path d="M20,964 H690" stroke="#CBD5E1"/>
+<text x="355.0" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="355.0" y="52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Clases del Dominio: Inventario</text>
+<text x="20" y="984" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Recuadros grises: clases de otro módulo. Las llaves foráneas se muestran como asociaciones, no como atributos.</text>
+<text x="20" y="1002" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Rombo negro: composición (el detalle se borra con su documento).   / : atributo calculado.   [0..1]: atributo</text>
+<text x="20" y="1020" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">opcional.   {a | b}: valores permitidos.</text>
+<text x="20" y="1038" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Las operaciones son funciones de backend/app/modules/inventario/service.py.</text></svg>

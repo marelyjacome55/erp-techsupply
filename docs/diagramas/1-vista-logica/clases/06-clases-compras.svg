@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="1070" viewBox="0 0 830 1070"><rect width="100%" height="100%" fill="#FFFFFF"/><path d="M545,115 L477,115" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="484" y="108" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="538" y="108" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#0F172A">0..*</text>
+<path d="M667.5,174 L667.5,230" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="674.5" y="222" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="674.5" y="191" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M667.5,340 L667.5,284" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="674.5" y="301" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="674.5" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M379.5,340 L379.5,160" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="386.5" y="177" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="386.5" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M117.5,340 L117.5,284" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="124.5" y="301" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="124.5" y="332" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M215,430 L282,430" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="275" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#0F172A">1</text>
+<text x="222" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M477,430 L545,430" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="538" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#0F172A">0..1</text>
+<text x="484" y="423" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M117.5,636 L117.5,516" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polygon points="117.5,516 111.5,525 117.5,534 123.5,525" fill="#334155"/>
+<text x="124.5" y="549" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="124.5" y="628" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1..*</text>
+<path d="M379.5,636 L379.5,570" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polygon points="379.5,570 373.5,579 379.5,588 385.5,579" fill="#334155"/>
+<text x="386.5" y="603" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="386.5" y="628" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1..*</text>
+<path d="M215,691 L282,691" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="275" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="end" fill="#0F172A">1</text>
+<text x="222" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M117.5,826 L117.5,766" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="124.5" y="783" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="124.5" y="818" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<path d="M477,691 L814,691 L814,257.0 L790,257.0" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="797" y="250.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">1</text>
+<text x="484" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="start" fill="#0F172A">0..*</text>
+<rect x="282" y="80" width="195" height="80" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
+<text x="379.5" y="101" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Proveedor</text>
+<text x="379.5" y="120" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#64748B">(de Gestión Maestra)</text>
+<path d="M282,130 H477" stroke="#334155"/>
+<text x="379.5" y="148" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="middle" fill="#0F172A">+desempeno_proveedor()</text>
+<rect x="545" y="80" width="245" height="94" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="545" y="80" width="245" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="667.5" y="100" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">HistorialPrecio</text>
+<text x="555" y="128" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="555" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+precio: Decimal</text>
+<text x="555" y="164" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: date</text>
+<rect x="545" y="230" width="245" height="54" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
+<text x="667.5" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Producto</text>
+<text x="667.5" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#64748B">(de Gestión Maestra)</text>
+<rect x="20" y="230" width="195" height="54" fill="#F1F5F9" stroke="#334155" stroke-width="1.3"/>
+<text x="117.5" y="251" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Almacen</text>
+<text x="117.5" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="italic" text-anchor="middle" fill="#64748B">(de Gestión Maestra)</text>
+<rect x="20" y="340" width="195" height="176" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="340" width="195" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="117.5" y="360" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Recepcion</text>
+<text x="30" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="30" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: datetime</text>
+<text x="30" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+estado: str</text>
+<text x="44" y="442" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{conforme | </text>
+<text x="44" y="460" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">con_diferencias}</text>
+<text x="30" y="478" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+observaciones: str [0..1]</text>
+<path d="M20,488 H215" stroke="#334155"/>
+<text x="30" y="506" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+registrar_recepcion()</text>
+<rect x="282" y="340" width="195" height="230" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="282" y="340" width="195" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="379.5" y="360" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">OrdenCompra</text>
+<text x="292" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="292" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+folio: str</text>
+<text x="292" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: date</text>
+<text x="292" y="442" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+estado: str</text>
+<text x="306" y="460" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{emitida | aprobada | </text>
+<text x="306" y="478" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">parcial | recibida | </text>
+<text x="306" y="496" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">cancelada}</text>
+<path d="M282,506 H477" stroke="#334155"/>
+<text x="292" y="524" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+crear_orden()</text>
+<text x="292" y="542" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+detalle_orden()</text>
+<text x="292" y="560" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cambiar_estado_orden()</text>
+<rect x="545" y="340" width="245" height="194" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="545" y="340" width="245" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="667.5" y="360" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Requisicion</text>
+<text x="555" y="388" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="555" y="406" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: date</text>
+<text x="555" y="424" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad_sugerida: int</text>
+<text x="555" y="442" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+estado: str</text>
+<text x="569" y="460" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{pendiente | ordenada | cancelada}</text>
+<path d="M545,470 H790" stroke="#334155"/>
+<text x="555" y="488" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+crear_requisicion()</text>
+<text x="555" y="506" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cancelar_requisicion()</text>
+<text x="555" y="524" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+generar_requisiciones_automaticas()</text>
+<rect x="20" y="636" width="195" height="130" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="636" width="195" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="117.5" y="656" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleRecepcion</text>
+<text x="30" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="30" y="702" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad_recibida: int</text>
+<text x="30" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+estado_item: str</text>
+<text x="44" y="738" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">{bueno | danado | </text>
+<text x="44" y="756" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#64748B">precio_distinto}</text>
+<rect x="282" y="636" width="195" height="94" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="282" y="636" width="195" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="379.5" y="656" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DetalleOC</text>
+<text x="292" y="684" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="292" y="702" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad: int</text>
+<text x="292" y="720" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+precio_unitario: Decimal</text>
+<rect x="20" y="826" width="195" height="140" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/>
+<rect x="20" y="826" width="195" height="30" fill="#DCFCE7" stroke="#334155" stroke-width="1.3"/>
+<text x="117.5" y="846" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">DevolucionCompra</text>
+<text x="30" y="874" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+id: UUID</text>
+<text x="30" y="892" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+cantidad: int</text>
+<text x="30" y="910" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+motivo: str</text>
+<text x="30" y="928" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+fecha: date</text>
+<path d="M20,938 H215" stroke="#334155"/>
+<text x="30" y="956" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="normal" font-style="normal" text-anchor="start" fill="#0F172A">+registrar_devolucion()</text>
+<path d="M20,992 H810" stroke="#CBD5E1"/>
+<text x="415.0" y="28" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">ERP TechSupply Solutions</text>
+<text x="415.0" y="52" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#0F172A">Clases del Dominio: Compras</text>
+<text x="20" y="1012" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Recuadros grises: clases de otro módulo. Las llaves foráneas se muestran como asociaciones, no como atributos.</text>
+<text x="20" y="1030" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Rombo negro: composición (el detalle se borra con su documento).   [0..1]: atributo opcional.   {a | b}: valores permitidos.</text>
+<text x="20" y="1048" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#475569">Las operaciones son funciones de backend/app/modules/compras/service.py.</text></svg>
